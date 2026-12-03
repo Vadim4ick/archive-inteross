@@ -48,7 +48,7 @@
   padding: 0;
   border: 0;
   border-radius: 50%;
-  background: none;
+  background: rgb(255 255 255 / 85%);
   cursor: pointer;
 }
 
@@ -70,7 +70,7 @@
 
 .comic-reader__arrow:disabled,
 .comic-viewer__arrow:disabled {
-  opacity: 0.35;
+  opacity: 0.5;
   cursor: default;
 }
 
@@ -194,8 +194,34 @@
   padding: 0;
   border: 0;
   border-radius: 50%;
-  background: var(--color-text);
+  background: var(--color-filter-background);
   cursor: pointer;
+}
+
+.comic-reader__arrow,
+.comic-viewer__arrow {
+  border: 1px solid rgb(255 255 255 / 60%);
+  box-shadow: 0 2px 8px rgb(0 0 0 / 12%);
+  transition: background-color var(--transition-duration), transform var(--transition-duration);
+}
+
+.comic-viewer__arrow {
+  border-color: var(--color-border);
+}
+
+@media (hover: hover) {
+  .comic-reader__arrow:not(:disabled):hover {
+    background: var(--color-background);
+  }
+
+  .comic-viewer__arrow:not(:disabled):hover {
+    background: var(--color-border);
+  }
+}
+
+.comic-reader__arrow:not(:disabled):active,
+.comic-viewer__arrow:not(:disabled):active {
+  transform: scale(0.94);
 }
 
 .comic-reader__arrow:focus-visible,
@@ -229,14 +255,6 @@
 
   .comic-reader__arrow--next {
     right: 8px;
-  }
-
-  .comic-reader__arrow-icon {
-    transform: scale(0.595);
-  }
-
-  .comic-reader__arrow-icon--previous {
-    transform: rotate(180deg) scale(0.595);
   }
 
   .comic-reader__footer {
@@ -282,6 +300,16 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .comic-reader__arrow,
+  .comic-viewer__arrow {
+    transition: none;
+  }
+
+  .comic-reader__arrow:not(:disabled):active,
+  .comic-viewer__arrow:not(:disabled):active {
+    transform: none;
+  }
+
   .comic-reader__image,
   .comic-viewer[open] {
     animation: none;

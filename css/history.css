@@ -182,8 +182,7 @@
 
 @media (max-width: 767px) {
   .company-history {
-    --history-scroll-offset: 100px;
-    margin-top: 67px;
+    --history-scroll-offset: 30px;
   }
 
   .company-history__header {
@@ -207,19 +206,12 @@
   }
 
   .history-periods {
-    position: fixed;
-    height: 67px;
-    z-index: 5;
-    top: 0;
-    right: 0;
-    left: 0;
+    position: static;
     max-height: none;
-    padding: 16px;
-    overflow-x: auto;
-    overflow-y: hidden;
+    margin-bottom: 32px;
+    padding-bottom: 16px;
+    overflow: visible;
     border-bottom: 1px solid var(--color-border);
-    background: var(--color-background);
-    scrollbar-width: none;
   }
 
   .history-periods__title {
@@ -228,8 +220,8 @@
 
   .history-periods__list {
     flex-direction: row;
-    gap: 24px;
-    width: max-content;
+    flex-wrap: wrap;
+    gap: 16px 24px;
   }
 
   .history-periods__link {

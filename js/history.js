@@ -12,7 +12,7 @@
   let scheduled = false;
 
   function scrollOffset() {
-    return mobile.matches ? navigation.getBoundingClientRect().height + 24 : 32;
+    return mobile.matches ? 30 : 32;
   }
 
   function activate(id) {
@@ -25,14 +25,6 @@
       if (active) link.setAttribute('aria-current', 'location');
       else link.removeAttribute('aria-current');
 
-      if (active && mobile.matches) {
-        const linkBounds = link.getBoundingClientRect();
-        const navBounds = navigation.getBoundingClientRect();
-        navigation.scrollTo({
-          left: navigation.scrollLeft + linkBounds.left - navBounds.left - (navigation.clientWidth - linkBounds.width) / 2,
-          behavior: reducedMotion.matches ? 'auto' : 'smooth',
-        });
-      }
     });
   }
 
