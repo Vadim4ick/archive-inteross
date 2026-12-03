@@ -12,7 +12,9 @@
   <meta name="description" content="Архив реализованных проектов Интеррос с фильтрацией по отраслям.">
   <link rel="stylesheet" href="../css/projects.css">
   <link rel="stylesheet" href="../css/industry-banner.css">
+  <link rel="stylesheet" href="../css/project-dialog.css">
   <script src="../js/projects.js" defer></script>
+  <script src="../js/project-dialog.js" defer></script>
 </head>
 <body>
   <main class="projects" aria-labelledby="projects-title">
@@ -42,137 +44,254 @@
     <p class="projects__status" role="status" aria-live="polite" aria-atomic="true" data-project-status>Все отрасли. Показано проектов: 10</p>
     <ul class="projects__grid" id="project-grid" aria-label="Реализованные проекты">
       <li class="projects__item" data-project-category="finance">
-        <a class="project-card" href="projects/rosbank-2011.html" aria-labelledby="project-title-rosbank-2011">
-          <div class="project-card__content">
-            <div class="project-card__header">
-              <p class="project-card__years">1998–2011</p>
+        <button class="project-card" type="button" data-project-id="rosbank-2011" aria-labelledby="project-title-rosbank-2011" aria-haspopup="dialog" aria-controls="project-dialog">
+          <span class="project-card__content">
+            <span class="project-card__header">
+              <span class="project-card__years">1998–2011</span>
               <img class="project-card__arrow" src="../assets/icons/project-arrow.svg" width="24" height="24" alt="">
-            </div>
-            <h2 class="project-card__title" id="project-title-rosbank-2011">Росбанк (до 2011)</h2>
-            <p class="project-card__description">Создание и развитие одного из крупнейших частных банков России.</p>
-          </div>
+            </span>
+            <span class="project-card__title" id="project-title-rosbank-2011">Росбанк (до 2011)</span>
+            <span class="project-card__description">Создание и развитие одного из крупнейших частных банков России.</span>
+          </span>
           <img class="project-card__image" src="../assets/images/projects/Прямоугольник/Финансы - 01.png" width="542" height="274" alt="" decoding="async">
-        </a>
+        </button>
       </li>
       <li class="projects__item" data-project-category="finance">
-        <a class="project-card" href="projects/mfk.html" aria-labelledby="project-title-mfk">
-          <div class="project-card__content">
-            <div class="project-card__header">
-              <p class="project-card__years">1990 - 1998</p>
+        <button class="project-card" type="button" data-project-id="mfk" aria-labelledby="project-title-mfk" aria-haspopup="dialog" aria-controls="project-dialog">
+          <span class="project-card__content">
+            <span class="project-card__header">
+              <span class="project-card__years">1990 - 1998</span>
               <img class="project-card__arrow" src="../assets/icons/project-arrow.svg" width="24" height="24" alt="">
-            </div>
-            <h2 class="project-card__title" id="project-title-mfk">МФК</h2>
-            <p class="project-card__description">Сопровождение российских и международных финансовых сделок.</p>
-          </div>
+            </span>
+            <span class="project-card__title" id="project-title-mfk">МФК</span>
+            <span class="project-card__description">Сопровождение российских и международных финансовых сделок.</span>
+          </span>
           <img class="project-card__image" src="../assets/images/projects/Прямоугольник/Финансы - 02.png" width="540" height="273" alt="" decoding="async">
-        </a>
+        </button>
       </li>
       <li class="projects__item" data-project-category="finance">
-        <a class="project-card" href="projects/onexim-bank.html" aria-labelledby="project-title-onexim-bank">
-          <div class="project-card__content">
-            <div class="project-card__header">
-              <p class="project-card__years">1993 - 2000</p>
+        <button class="project-card" type="button" data-project-id="onexim-bank" aria-labelledby="project-title-onexim-bank" aria-haspopup="dialog" aria-controls="project-dialog">
+          <span class="project-card__content">
+            <span class="project-card__header">
+              <span class="project-card__years">1993 - 2000</span>
               <img class="project-card__arrow" src="../assets/icons/project-arrow.svg" width="24" height="24" alt="">
-            </div>
-            <h2 class="project-card__title" id="project-title-onexim-bank">Онэксим-банк</h2>
-            <p class="project-card__description">Частный банк для обслуживания внешнеэкономических сделок.</p>
-          </div>
+            </span>
+            <span class="project-card__title" id="project-title-onexim-bank">Онэксим-банк</span>
+            <span class="project-card__description">Частный банк для обслуживания внешнеэкономических сделок.</span>
+          </span>
           <img class="project-card__image" src="../assets/images/projects/Прямоугольник/Финансы - 03.png" width="540" height="273" alt="" decoding="async">
-        </a>
+        </button>
       </li>
       <li class="projects__item" data-project-category="finance">
-        <a class="project-card" href="projects/soglasie.html" aria-labelledby="project-title-soglasie">
-          <div class="project-card__content">
-            <div class="project-card__header">
-              <p class="project-card__years">1993 - 2008</p>
+        <button class="project-card" type="button" data-project-id="soglasie" aria-labelledby="project-title-soglasie" aria-haspopup="dialog" aria-controls="project-dialog">
+          <span class="project-card__content">
+            <span class="project-card__header">
+              <span class="project-card__years">1993 - 2008</span>
               <img class="project-card__arrow" src="../assets/icons/project-arrow.svg" width="24" height="24" alt="">
-            </div>
-            <h2 class="project-card__title" id="project-title-soglasie">Согласие</h2>
-            <p class="project-card__description">Один из пионеров российского рынка страховых услуг.</p>
-          </div>
+            </span>
+            <span class="project-card__title" id="project-title-soglasie">Согласие</span>
+            <span class="project-card__description">Один из пионеров российского рынка страховых услуг.</span>
+          </span>
           <img class="project-card__image" src="../assets/images/projects/Прямоугольник/Финансы - 04.png" width="540" height="273" alt="" loading="lazy" decoding="async">
-        </a>
+        </button>
       </li>
       <li class="projects__item" data-project-category="finance">
-        <a class="project-card" href="projects/interros-dostoinstvo.html" aria-labelledby="project-title-interros-dostoinstvo">
-          <div class="project-card__content">
-            <div class="project-card__header">
-              <p class="project-card__years">1993 - 2006</p>
+        <button class="project-card" type="button" data-project-id="interros-dostoinstvo" aria-labelledby="project-title-interros-dostoinstvo" aria-haspopup="dialog" aria-controls="project-dialog">
+          <span class="project-card__content">
+            <span class="project-card__header">
+              <span class="project-card__years">1993 - 2006</span>
               <img class="project-card__arrow" src="../assets/icons/project-arrow.svg" width="24" height="24" alt="">
-            </div>
-            <h2 class="project-card__title" id="project-title-interros-dostoinstvo">Интеррос-Достоинство</h2>
-            <p class="project-card__description">Негосударственный пенсионный фонд, основанный в 1993 году.</p>
-          </div>
+            </span>
+            <span class="project-card__title" id="project-title-interros-dostoinstvo">Интеррос-Достоинство</span>
+            <span class="project-card__description">Негосударственный пенсионный фонд, основанный в 1993 году.</span>
+          </span>
           <img class="project-card__image" src="../assets/images/projects/Прямоугольник/Финансы - 05.png" width="542" height="274" alt="" loading="lazy" decoding="async">
-        </a>
+        </button>
       </li>
       <li class="projects__item" data-project-category="finance">
-        <a class="project-card" href="projects/interros-leasing.html" aria-labelledby="project-title-interros-leasing">
-          <div class="project-card__content">
-            <div class="project-card__header">
-              <p class="project-card__years">1993 - 2007</p>
+        <button class="project-card" type="button" data-project-id="interros-leasing" aria-labelledby="project-title-interros-leasing" aria-haspopup="dialog" aria-controls="project-dialog">
+          <span class="project-card__content">
+            <span class="project-card__header">
+              <span class="project-card__years">1993 - 2007</span>
               <img class="project-card__arrow" src="../assets/icons/project-arrow.svg" width="24" height="24" alt="">
-            </div>
-            <h2 class="project-card__title" id="project-title-interros-leasing">Интеррос-Лизинг</h2>
-            <p class="project-card__description">Один из участников формирования российского рынка лизинга.</p>
-          </div>
+            </span>
+            <span class="project-card__title" id="project-title-interros-leasing">Интеррос-Лизинг</span>
+            <span class="project-card__description">Один из участников формирования российского рынка лизинга.</span>
+          </span>
           <img class="project-card__image" src="../assets/images/projects/Прямоугольник/Финансы - 06.png" width="540" height="273" alt="" loading="lazy" decoding="async">
-        </a>
+        </button>
       </li>
       <li class="projects__item" data-project-category="finance">
-        <a class="project-card" href="projects/atomyze.html" aria-labelledby="project-title-atomyze">
-          <div class="project-card__content">
-            <div class="project-card__header">
-              <p class="project-card__years">2021</p>
+        <button class="project-card" type="button" data-project-id="atomyze" aria-labelledby="project-title-atomyze" aria-haspopup="dialog" aria-controls="project-dialog">
+          <span class="project-card__content">
+            <span class="project-card__header">
+              <span class="project-card__years">2021</span>
               <img class="project-card__arrow" src="../assets/icons/project-arrow.svg" width="24" height="24" alt="">
-            </div>
-            <h2 class="project-card__title" id="project-title-atomyze">Атомайз</h2>
-            <p class="project-card__description">Первая в России платформа с допуском к выпуску ЦФА.</p>
-          </div>
+            </span>
+            <span class="project-card__title" id="project-title-atomyze">Атомайз</span>
+            <span class="project-card__description">Первая в России платформа с допуском к выпуску ЦФА.</span>
+          </span>
           <img class="project-card__image" src="../assets/images/projects/Прямоугольник/Финансы - 07.png" width="540" height="273" alt="" loading="lazy" decoding="async">
-        </a>
+        </button>
       </li>
       <li class="projects__item" data-project-category="finance">
-        <a class="project-card" href="projects/rosbank.html" aria-labelledby="project-title-rosbank">
-          <div class="project-card__content">
-            <div class="project-card__header">
-              <p class="project-card__years">2022</p>
+        <button class="project-card" type="button" data-project-id="rosbank" aria-labelledby="project-title-rosbank" aria-haspopup="dialog" aria-controls="project-dialog">
+          <span class="project-card__content">
+            <span class="project-card__header">
+              <span class="project-card__years">2022</span>
               <img class="project-card__arrow" src="../assets/icons/project-arrow.svg" width="24" height="24" alt="">
-            </div>
-            <h2 class="project-card__title" id="project-title-rosbank">Росбанк</h2>
-            <p class="project-card__description">Крупный российский банк для частных и корпоративных клиентов.</p>
-          </div>
+            </span>
+            <span class="project-card__title" id="project-title-rosbank">Росбанк</span>
+            <span class="project-card__description">Крупный российский банк для частных и корпоративных клиентов.</span>
+          </span>
           <img class="project-card__image" src="../assets/images/projects/Прямоугольник/Финансы - 08.png" width="540" height="273" alt="" loading="lazy" decoding="async">
-        </a>
+        </button>
       </li>
       <li class="projects__item" data-project-category="metallurgy">
-        <a class="project-card" href="projects/polyus.html" aria-labelledby="project-title-polyus">
-          <div class="project-card__content">
-            <div class="project-card__header">
-              <p class="project-card__years">2005 - 2009</p>
+        <button class="project-card" type="button" data-project-id="polyus" aria-labelledby="project-title-polyus" aria-haspopup="dialog" aria-controls="project-dialog">
+          <span class="project-card__content">
+            <span class="project-card__header">
+              <span class="project-card__years">2005 - 2009</span>
               <img class="project-card__arrow" src="../assets/icons/project-arrow.svg" width="24" height="24" alt="">
-            </div>
-            <h2 class="project-card__title" id="project-title-polyus">Полюс Золото</h2>
-            <p class="project-card__description">Создание и развитие одного из крупнейших частных банков России.</p>
-          </div>
+            </span>
+            <span class="project-card__title" id="project-title-polyus">Полюс Золото</span>
+            <span class="project-card__description">Создание и развитие одного из крупнейших частных банков России.</span>
+          </span>
           <img class="project-card__image" src="../assets/images/projects/Прямоугольник/Металлургия - 01.png" width="540" height="273" alt="" loading="lazy" decoding="async">
-        </a>
+        </button>
       </li>
       <li class="projects__item" data-project-category="metallurgy">
-        <a class="project-card" href="projects/nlmk.html" aria-labelledby="project-title-nlmk">
-          <div class="project-card__content">
-            <div class="project-card__header">
-              <p class="project-card__years">1993 - 2002</p>
+        <button class="project-card" type="button" data-project-id="nlmk" aria-labelledby="project-title-nlmk" aria-haspopup="dialog" aria-controls="project-dialog">
+          <span class="project-card__content">
+            <span class="project-card__header">
+              <span class="project-card__years">1993 - 2002</span>
               <img class="project-card__arrow" src="../assets/icons/project-arrow.svg" width="24" height="24" alt="">
-            </div>
-            <h2 class="project-card__title" id="project-title-nlmk">НЛМК</h2>
-            <p class="project-card__description">Сопровождение российских и международных финансовых сделок.</p>
-          </div>
+            </span>
+            <span class="project-card__title" id="project-title-nlmk">НЛМК</span>
+            <span class="project-card__description">Сопровождение российских и международных финансовых сделок.</span>
+          </span>
           <img class="project-card__image" src="../assets/images/projects/Прямоугольник/Металлургия - 02.png" width="540" height="273" alt="" loading="lazy" decoding="async">
-        </a>
+        </button>
       </li>
     </ul>
     <a class="projects__back" href="../index.html">Вернуться в архив</a>
   </main>
+  <dialog id="project-dialog" class="project-dialog" aria-labelledby="dialog-project-title" data-project-dialog>
+    <div class="project-dialog__top">
+      <p class="project-dialog__meta" data-dialog-meta></p>
+      <button class="project-dialog__close" type="button" aria-label="Закрыть проект" data-dialog-close autofocus>
+        <img src="../assets/icons/close.svg" width="24" height="24" alt="">
+      </button>
+    </div>
+    <div class="project-dialog__heading">
+      <img class="project-dialog__logo" src="../assets/images/projects/Квадарт/Финансы - 01.png" width="82" height="82" alt="" data-dialog-logo>
+      <h2 class="project-dialog__title" id="dialog-project-title" data-dialog-title></h2>
+    </div>
+    <div class="project-dialog__body" data-dialog-body></div>
+  </dialog>
+  <template data-project-details="rosbank-2011">
+    <section class="project-dialog__section">
+      <h3 class="project-dialog__subtitle">О проекте</h3>
+      <p>«Интеррос» создал Росбанк в кризис 1998 года в качестве «бридж-банка» для «Онэксим-банка». В 2002 году Росбанк полностью решил все долговые обязательства «Онэксим-банка» и МФК. В результате объединения команд был создан эффективный финансовый институт. В 2003 году Росбанк принял новую стратегию развития, включающую в себя не только корпоративное обслуживание, но и активную работу с физическими лицами. В 2006 году «Интеррос» и французская банковская группа «Сосьете Женераль» договорились о партнёрстве в развитии бизнеса. В 2008 году «Сосьете Женераль» стала контролирующим акционером Росбанка.</p>
+    </section>
+    <section class="project-dialog__section project-dialog__section--divided">
+      <h3 class="project-dialog__subtitle">Результаты инвестиций</h3>
+      <div class="project-dialog__stats">
+        <div class="project-dialog__stat">
+          <p class="project-dialog__value">$400 млн</p>
+          <p class="project-dialog__caption">Инвестировали (с учетом инвестиций в «Онэксим-банк» до 1998 года)</p>
+        </div>
+        <div class="project-dialog__stat">
+          <p class="project-dialog__value">$2,5 млрд</p>
+          <p class="project-dialog__caption">Общая сумма от продажи акций</p>
+        </div>
+      </div>
+    </section>
+    <section class="project-dialog__section">
+      <h3 class="project-dialog__subtitle">АКБ «Росбанк»</h3>
+      <ol class="project-dialog__list">
+        <li>Многопрофильный частный финансово-кредитный институт.</li>
+        <li>По размеру активов и капиталу входит в 10-ку крупнейших банков России.</li>
+        <li>Крупнейшая частная региональная сеть: более 600 подразделений и 3000 банкоматов в 70 регионах РФ.</li>
+      </ol>
+    </section>
+    <section class="project-dialog__section project-dialog__section--divided">
+      <h3 class="project-dialog__subtitle">История</h3>
+      <ol class="project-dialog__timeline">
+        <li class="project-dialog__event">
+          <img class="project-dialog__dot" src="../assets/icons/timeline-dot.svg" width="21" height="21" alt="">
+          <h4 class="project-dialog__year">1998 год</h4>
+          <p>«Интеррос» создает «Росбанк» во время кризиса как «бридж-банк» для «Онэксим-банка». «Росбанк» первым из российских банков полностью решает все долговые вопросы «Онэксим-банка» и «МФК», возникшие из-за кризиса. Все активы и пассивы банков (после реструктуризации обязательств перед кредиторами) переводятся в «Росбанк».</p>
+        </li>
+        <li class="project-dialog__event">
+          <img class="project-dialog__dot" src="../assets/icons/timeline-dot.svg" width="21" height="21" alt="">
+          <h4 class="project-dialog__year">2002 год</h4>
+          <p>В результате объединения команд «МФК», «Онексим-банка» и «Росбанка» сформирован эффективный финансовый институт, предлагающий своим клиентам качественное обслуживание: от предоставления традиционных коммерческих услуг до совершения сложных инвестиционных сделок.</p>
+        </li>
+        <li class="project-dialog__event">
+          <img class="project-dialog__dot" src="../assets/icons/timeline-dot.svg" width="21" height="21" alt="">
+          <h4 class="project-dialog__year">2003 год</h4>
+          <p>«Росбанк» принимает новый план стратегического развития, предполагающий не только корпоративное обслуживание, но и активную работу с физическими лицами: объявлено о намерении «пойти в розницу».</p>
+                  <p>В рамках реализации стратегии «Интеррос» приобрел:</p>
+                  <ul class="project-dialog__event-list">
+                    <li>
+                      350 филиалов банковской сети «Первое О. В. К.» (за $200 млн) — второй после Сбербанка РФ по количеству региональных филиалов и отделений
+                    </li>
+                    <li>
+                      процессинговую компанию «СТБ Кард»
+                    </li>
+                    <li>
+                      инкассаторскую фирму «Инкахран»
+                    </li>
+                    <li>
+                      небанковскую кредитную организацию «Объединённая расчётная система»
+                    </li>
+                  </ul>
+        </li>
+        <li class="project-dialog__event">
+          <img class="project-dialog__dot" src="../assets/icons/timeline-dot.svg" width="21" height="21" alt="">
+          <h4 class="project-dialog__year">2005 год</h4>
+          <p>Итоги объединения активов «Росбанка» и «Первого О. В. К»:</p>
+                  <ul class="project-dialog__event-list">
+                    <li>
+                      крупнейший в России частный розничный банк
+                    </li>
+                    <li>
+                      более 600 отделений в России
+                    </li>
+                  </ul>
+        </li>
+        <li class="project-dialog__event">
+          <img class="project-dialog__dot" src="../assets/icons/timeline-dot.svg" width="21" height="21" alt="">
+          <h4 class="project-dialog__year">2006 год</h4>
+          <p>«Интеррос» и французская банковская группа «Сосьете Женераль» (Societe Generale — SG) договариваются о партнёрстве в развитии банковского бизнеса. В июне SG приобретает у «Интерроса» 10% акций «Росбанка» за $317 млн долларов. В сентябре SG приобретает ещё 10% за такую же сумму, получив опцион на покупку 30% пакета акций банка за $1,7 млрд.</p>
+        </li>
+        <li class="project-dialog__event">
+          <img class="project-dialog__dot" src="../assets/icons/timeline-dot.svg" width="21" height="21" alt="">
+          <h4 class="project-dialog__year">2008 год</h4>
+          <p>В феврале опцион реализован. SG становится контролирующим акционером «Росбанка».</p>
+        </li>
+        <li class="project-dialog__event">
+          <img class="project-dialog__dot" src="../assets/icons/timeline-dot.svg" width="21" height="21" alt="">
+          <h4 class="project-dialog__year">2010 год</h4>
+          <p>Акционеры принимают решение о консолидации российских активов Societe Generale, включая «Росбанк» и другие российские дочерние банки: «Банк Сосьете Женераль Восток» (BSGV), «Русфинанс», DeltaCredit с целью максимальной синергии различных бизнес-направлений и завоевания позиций лидирующего международного финансового института в России.</p>
+        </li>
+        <li class="project-dialog__event">
+          <img class="project-dialog__dot" src="../assets/icons/timeline-dot.svg" width="21" height="21" alt="">
+          <h4 class="project-dialog__year">2011 год</h4>
+          <p>«Росбанк» приобретает у SG банки «Русфинанс» и DeltaCredit, которые становятся 100%-ми дочерними банками «Росбанка». В середине 2011 года «Росбанк» объединяется с BSGV, став крупнейшим международным финансовым институтом в России. К этому моменту доля SG в «Росбанке» достигает 82,4%.</p>
+        </li>
+        <li class="project-dialog__event">
+          <img class="project-dialog__dot" src="../assets/icons/timeline-dot.svg" width="21" height="21" alt="">
+          <h4 class="project-dialog__year">2014 год</h4>
+          <p>«Интеррос» продает 7% «Росбанка» Societe Generale, завершая многоступенчатый процесс по реализации акций банка французской группе.</p>
+        </li>
+      </ol>
+      <a class="project-dialog__website" href="https://www.rosbank.ru/" target="_blank" rel="noopener noreferrer">
+        <img src="../assets/icons/website.svg" alt="">
+        www.rosbank.ru
+      </a>
+    </section>
+  </template>
 </body>
 </html>

@@ -60,12 +60,16 @@
   flex-direction: column;
   min-height: 367px;
   height: 100%;
+  width: 100%;
   padding: 14px;
+  border: 0;
   border-radius: var(--card-radius);
   background: var(--color-background);
   box-shadow: 0 4px 6.95px rgb(60 65 85 / 9%);
   color: var(--color-text);
-  text-decoration: none;
+  font-family: inherit;
+  text-align: left;
+  cursor: pointer;
   transition: box-shadow var(--transition-duration);
 }
 
