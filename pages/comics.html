@@ -3,18 +3,218 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex">
-  <title>История: комиксы — Архив Интеррос</title>
+  <meta name="description" content="История Интеррос в комиксах: от создания компании до развития и раздела бизнеса.">
+  <title>История: комиксы — Интеррос</title>
   <link rel="icon" href="../assets/icons/arrow-right.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../css/reset.css">
   <link rel="stylesheet" href="../css/variables.css">
   <link rel="stylesheet" href="../css/style.css">
   <link rel="stylesheet" href="../css/responsive.css">
+  <link rel="stylesheet" href="../css/history.css">
+  <link rel="stylesheet" href="../css/comics.css">
+  <script src="../js/history.js" defer></script>
+  <script src="../js/comics.js" defer></script>
 </head>
 <body>
-  <main class="section-page">
-    <a class="section-page__back" href="../index.html">Вернуться в архив</a>
-    <h1 class="section-page__title">История: комиксы</h1>
+  <main class="company-history" aria-labelledby="comics-title">
+    <header class="company-history__header">
+      <h1 class="company-history__title" id="comics-title">История:<br>комиксы</h1>
+      <a class="history-comics history-comics--history" href="history.html">
+        <span class="history-comics__art" aria-hidden="true">
+          <img class="history-comics__image" src="../assets/images/comics/history-link.png" alt="">
+        </span>
+        <span class="history-comics__label">История компании</span>
+      </a>
+    </header>
+    <p class="company-history__intro">«Интеррос» в течение всей своей деятельности во многом определял деловой климат новейшей России.</p>
+    <div class="company-history__layout">
+      <nav class="history-periods" aria-label="Периоды истории в комиксах" data-history-periods>
+        <p class="history-periods__title">Периоды</p>
+        <ul class="history-periods__list">
+          <li><a class="history-periods__link history-periods__link--active" href="#comic-1990-1991" aria-current="location" data-history-link>1990 — 1991</a></li>
+          <li><a class="history-periods__link" href="#comic-1992-1994" data-history-link>1992 — 1994</a></li>
+          <li><a class="history-periods__link" href="#comic-1995-1997" data-history-link>1995 — 1997</a></li>
+          <li><a class="history-periods__link" href="#comic-1998-2002" data-history-link>1998 — 2002</a></li>
+          <li><a class="history-periods__link" href="#comic-2003-2006" data-history-link>2003 — 2006</a></li>
+          <li><a class="history-periods__link" href="#comic-2007-2008" data-history-link>2007 — 2008</a></li>
+        </ul>
+      </nav>
+      <div class="company-history__events">
+        <section class="history-period comic-chapter" id="comic-1990-1991" aria-labelledby="comic-title-1990-1991" data-history-period>
+          <p class="history-entry__year">1990 — 1991</p>
+          <h2 class="history-entry__title comic-chapter__title" id="comic-title-1990-1991">Консалтинг в сфере внешней торговли</h2>
+          <p class="comic-chapter__description">Заканчивается советская эпоха. Экономика трещит по швам. Разрываются внешнеэкономические связи, нарушаются экспортно-импортные потоки. Система уже не может соответствовать реалиям. Возникает потребность в новых профессионалах, способных выстраивать правила игры на обломках старого мира.</p>
+          <figure class="comic-reader" role="group" aria-roledescription="слайдер" aria-labelledby="comic-caption-1990-1991" tabindex="0" data-comic-reader data-initial-slide="1">
+            <div class="comic-reader__stage">
+              <img class="comic-reader__image" src="../assets/images/comics/comic-1990-01.png" width="468" height="234" alt="Как Потанин «Интеррос» создавал — кадр 1" draggable="false" loading="lazy" hidden data-comic-slide>
+              <img class="comic-reader__image" src="../assets/images/comics/comic-1990-02.png" width="468" height="234" alt="Как Потанин «Интеррос» создавал — кадр 2" draggable="false" data-comic-slide>
+              <button class="comic-reader__arrow comic-reader__arrow--previous" type="button" aria-label="Предыдущий кадр" data-comic-previous>
+                <img class="comic-reader__arrow-icon comic-reader__arrow-icon--previous" src="../assets/icons/comics-previous.svg" width="74" height="74" alt="">
+              </button>
+              <button class="comic-reader__arrow comic-reader__arrow--next" type="button" aria-label="Следующий кадр" disabled data-comic-next>
+                <img class="comic-reader__arrow-icon" src="../assets/icons/comics-next-1990.svg" width="74" height="74" alt="">
+              </button>
+            </div>
+            <figcaption class="comic-reader__footer">
+              <h3 class="comic-reader__title" id="comic-caption-1990-1991">Как Потанин «Интеррос» создавал</h3>
+              <div class="comic-reader__tools">
+                <output class="comic-reader__counter" aria-label="Текущий кадр и количество кадров" aria-live="polite" data-comic-counter>02/02</output>
+                <button class="comic-reader__expand" type="button" aria-label="Развернуть комикс «Как Потанин «Интеррос» создавал»" aria-haspopup="dialog" aria-controls="comic-viewer" data-comic-expand>
+                  <img src="../assets/icons/comics-expand.svg" width="24" height="24" alt="">
+                </button>
+              </div>
+            </figcaption>
+          </figure>
+        </section>
+        <section class="history-period comic-chapter" id="comic-1992-1994" aria-labelledby="comic-title-1992-1994" data-history-period>
+          <p class="history-entry__year">1992 — 1994</p>
+          <h2 class="history-entry__title comic-chapter__title" id="comic-title-1992-1994">Финансы и банковское дело</h2>
+          <p class="comic-chapter__description">Происходит либерализация цен, начинаются «шоковые реформы» Егора Гайдара. Для качественного осуществления внешнеэкономической деятельности России необходимы частные финансовые институты, отвечающие мировым стандартам и обладающие материальными и профессиональными возможностями для участия в крупных проектах государственного масштаба.</p>
+          <figure class="comic-reader" role="group" aria-roledescription="слайдер" aria-labelledby="comic-caption-1992-1994" tabindex="0" data-comic-reader data-initial-slide="0">
+            <div class="comic-reader__stage">
+              <img class="comic-reader__image" src="../assets/images/comics/comic-1992-01.png" width="468" height="234" alt="Как Потанин ФПГ создавал и заводы поднимал — кадр 1" draggable="false" loading="lazy" data-comic-slide>
+              <button class="comic-reader__arrow comic-reader__arrow--previous" type="button" aria-label="Предыдущий кадр" disabled data-comic-previous>
+                <img class="comic-reader__arrow-icon comic-reader__arrow-icon--previous" src="../assets/icons/comics-previous.svg" width="74" height="74" alt="">
+              </button>
+              <button class="comic-reader__arrow comic-reader__arrow--next" type="button" aria-label="Следующий кадр" disabled data-comic-next>
+                <img class="comic-reader__arrow-icon" src="../assets/icons/comics-next-1992.svg" width="74" height="74" alt="">
+              </button>
+            </div>
+            <figcaption class="comic-reader__footer">
+              <h3 class="comic-reader__title" id="comic-caption-1992-1994">Как Потанин ФПГ создавал и заводы поднимал</h3>
+              <div class="comic-reader__tools">
+                <output class="comic-reader__counter" aria-label="Текущий кадр и количество кадров" aria-live="polite" data-comic-counter>01/01</output>
+                <button class="comic-reader__expand" type="button" aria-label="Развернуть комикс «Как Потанин ФПГ создавал и заводы поднимал»" aria-haspopup="dialog" aria-controls="comic-viewer" data-comic-expand>
+                  <img src="../assets/icons/comics-expand.svg" width="24" height="24" alt="">
+                </button>
+              </div>
+            </figcaption>
+          </figure>
+        </section>
+        <section class="history-period comic-chapter" id="comic-1995-1997" aria-labelledby="comic-title-1995-1997" data-history-period>
+          <p class="history-entry__year">1995 — 1997</p>
+          <h2 class="history-entry__title comic-chapter__title" id="comic-title-1995-1997">Промышленная империя</h2>
+          <p class="comic-chapter__description">Завершается ваучерная приватизация, к руководству промышленных предприятий приходят «красные директора», неспособные эффективно действовать в рыночной экономике. Налицо — дефицит качественных собственников. В это время в стране — бюджетный кризис, лихорадка финансовой системы. У государства нет ни сил, ни средств, ни умений развивать отечественную промышленность.</p>
+          <figure class="comic-reader" role="group" aria-roledescription="слайдер" aria-labelledby="comic-caption-1995-1997" tabindex="0" data-comic-reader data-initial-slide="0">
+            <div class="comic-reader__stage">
+              <img class="comic-reader__image" src="../assets/images/comics/comic-1995-01.png" width="468" height="234" alt="Как Потанин в правительстве работал — кадр 1" draggable="false" loading="lazy" data-comic-slide>
+              <button class="comic-reader__arrow comic-reader__arrow--previous" type="button" aria-label="Предыдущий кадр" disabled data-comic-previous>
+                <img class="comic-reader__arrow-icon comic-reader__arrow-icon--previous" src="../assets/icons/comics-previous.svg" width="74" height="74" alt="">
+              </button>
+              <button class="comic-reader__arrow comic-reader__arrow--next" type="button" aria-label="Следующий кадр" disabled data-comic-next>
+                <img class="comic-reader__arrow-icon" src="../assets/icons/comics-next-1995.svg" width="74" height="74" alt="">
+              </button>
+            </div>
+            <figcaption class="comic-reader__footer">
+              <h3 class="comic-reader__title" id="comic-caption-1995-1997">Как Потанин в правительстве работал</h3>
+              <div class="comic-reader__tools">
+                <output class="comic-reader__counter" aria-label="Текущий кадр и количество кадров" aria-live="polite" data-comic-counter>01/01</output>
+                <button class="comic-reader__expand" type="button" aria-label="Развернуть комикс «Как Потанин в правительстве работал»" aria-haspopup="dialog" aria-controls="comic-viewer" data-comic-expand>
+                  <img src="../assets/icons/comics-expand.svg" width="24" height="24" alt="">
+                </button>
+              </div>
+            </figcaption>
+          </figure>
+        </section>
+        <section class="history-period comic-chapter" id="comic-1998-2002" aria-labelledby="comic-title-1998-2002" data-history-period>
+          <p class="history-entry__year">1998 — 2002</p>
+          <h2 class="history-entry__title comic-chapter__title" id="comic-title-1998-2002">Реструктуризация бизнеса</h2>
+          <p class="comic-chapter__description">Российская экономика переживает тяжелые времена. Низкие цены на нефть, кадровая чехарда в правительстве, дефолт. Эта ситуация подталкивает крупных бизнесменов к реструктуризации активов, зачастую весьма разнообразных. Появляется необходимость отстраивать эффективные, грамотно структурированные компании, работающие по мировым стандартам корпоративного управления.</p>
+          <figure class="comic-reader" role="group" aria-roledescription="слайдер" aria-labelledby="comic-caption-1998-2002" tabindex="0" data-comic-reader data-initial-slide="0">
+            <div class="comic-reader__stage">
+              <img class="comic-reader__image" src="../assets/images/comics/comic-1998-01.png" width="468" height="234" alt="Как Потанин кризис преодолевал — кадр 1" draggable="false" loading="lazy" data-comic-slide>
+              <button class="comic-reader__arrow comic-reader__arrow--previous" type="button" aria-label="Предыдущий кадр" disabled data-comic-previous>
+                <img class="comic-reader__arrow-icon comic-reader__arrow-icon--previous" src="../assets/icons/comics-previous-later.svg" width="74" height="74" alt="">
+              </button>
+              <button class="comic-reader__arrow comic-reader__arrow--next" type="button" aria-label="Следующий кадр" disabled data-comic-next>
+                <img class="comic-reader__arrow-icon" src="../assets/icons/comics-next.svg" width="74" height="74" alt="">
+              </button>
+            </div>
+            <figcaption class="comic-reader__footer">
+              <h3 class="comic-reader__title" id="comic-caption-1998-2002">Как Потанин кризис преодолевал</h3>
+              <div class="comic-reader__tools">
+                <output class="comic-reader__counter" aria-label="Текущий кадр и количество кадров" aria-live="polite" data-comic-counter>01/01</output>
+                <button class="comic-reader__expand" type="button" aria-label="Развернуть комикс «Как Потанин кризис преодолевал»" aria-haspopup="dialog" aria-controls="comic-viewer" data-comic-expand>
+                  <img src="../assets/icons/comics-expand.svg" width="24" height="24" alt="">
+                </button>
+              </div>
+            </figcaption>
+          </figure>
+        </section>
+        <section class="history-period comic-chapter" id="comic-2003-2006" aria-labelledby="comic-title-2003-2006" data-history-period>
+          <p class="history-entry__year">2003 — 2006</p>
+          <h2 class="history-entry__title comic-chapter__title" id="comic-title-2003-2006">«Инвестировать — значит вкладывать смысл»</h2>
+          <p class="comic-chapter__description">Россия вступает в период экономического роста. Бизнес становится более цивилизованным, открытым, прозрачным. Многие крупные предприниматели переходят из разряда «промышленных магнатов» в «инвесторов», т.е. людей, умеющих профессионально конвертировать деньги в качественную реструктуризацию, повышение эффективности и, как следствие, — рост стоимости своих проектов.</p>
+          <figure class="comic-reader" role="group" aria-roledescription="слайдер" aria-labelledby="comic-caption-2003-2006" tabindex="0" data-comic-reader data-initial-slide="0">
+            <div class="comic-reader__stage">
+              <img class="comic-reader__image" src="../assets/images/comics/comic-2003-01.png" width="468" height="234" alt="Как Потанин фонд создавал — кадр 1" draggable="false" loading="lazy" data-comic-slide>
+              <button class="comic-reader__arrow comic-reader__arrow--previous" type="button" aria-label="Предыдущий кадр" disabled data-comic-previous>
+                <img class="comic-reader__arrow-icon comic-reader__arrow-icon--previous" src="../assets/icons/comics-previous-later.svg" width="74" height="74" alt="">
+              </button>
+              <button class="comic-reader__arrow comic-reader__arrow--next" type="button" aria-label="Следующий кадр" disabled data-comic-next>
+                <img class="comic-reader__arrow-icon" src="../assets/icons/comics-next.svg" width="74" height="74" alt="">
+              </button>
+            </div>
+            <figcaption class="comic-reader__footer">
+              <h3 class="comic-reader__title" id="comic-caption-2003-2006">Как Потанин фонд создавал</h3>
+              <div class="comic-reader__tools">
+                <output class="comic-reader__counter" aria-label="Текущий кадр и количество кадров" aria-live="polite" data-comic-counter>01/01</output>
+                <button class="comic-reader__expand" type="button" aria-label="Развернуть комикс «Как Потанин фонд создавал»" aria-haspopup="dialog" aria-controls="comic-viewer" data-comic-expand>
+                  <img src="../assets/icons/comics-expand.svg" width="24" height="24" alt="">
+                </button>
+              </div>
+            </figcaption>
+          </figure>
+        </section>
+        <section class="history-period comic-chapter" id="comic-2007-2008" aria-labelledby="comic-title-2007-2008" data-history-period>
+          <p class="history-entry__year">2007 — 2008</p>
+          <h2 class="history-entry__title comic-chapter__title" id="comic-title-2007-2008">Раздел бизнеса</h2>
+          <p class="comic-chapter__description">Бизнес развивается, развиваются и различные подходы к его ведению. Кто-то предпочитает более консервативный и осторожный подход, кто-то увлекается инновациями. Кто-то предпочитает делегировать полномочия, кому-то важнее участвовать в оперативном управлении активами. Партнеры с различными позициями больше не могут эффективно сосуществовать. Между тем надвигается мировой кризис.</p>
+          <figure class="comic-reader" role="group" aria-roledescription="слайдер" aria-labelledby="comic-caption-2007-2008" tabindex="0" data-comic-reader data-initial-slide="0">
+            <div class="comic-reader__stage">
+              <img class="comic-reader__image" src="../assets/images/comics/comic-2007-01.png" width="468" height="234" alt="Как Потанин бизнес разделял — кадр 1" draggable="false" loading="lazy" data-comic-slide>
+              <button class="comic-reader__arrow comic-reader__arrow--previous" type="button" aria-label="Предыдущий кадр" disabled data-comic-previous>
+                <img class="comic-reader__arrow-icon comic-reader__arrow-icon--previous" src="../assets/icons/comics-previous-later.svg" width="74" height="74" alt="">
+              </button>
+              <button class="comic-reader__arrow comic-reader__arrow--next" type="button" aria-label="Следующий кадр" disabled data-comic-next>
+                <img class="comic-reader__arrow-icon" src="../assets/icons/comics-next.svg" width="74" height="74" alt="">
+              </button>
+            </div>
+            <figcaption class="comic-reader__footer">
+              <h3 class="comic-reader__title" id="comic-caption-2007-2008">Как Потанин бизнес разделял</h3>
+              <div class="comic-reader__tools">
+                <output class="comic-reader__counter" aria-label="Текущий кадр и количество кадров" aria-live="polite" data-comic-counter>01/01</output>
+                <button class="comic-reader__expand" type="button" aria-label="Развернуть комикс «Как Потанин бизнес разделял»" aria-haspopup="dialog" aria-controls="comic-viewer" data-comic-expand>
+                  <img src="../assets/icons/comics-expand.svg" width="24" height="24" alt="">
+                </button>
+              </div>
+            </figcaption>
+          </figure>
+        </section>
+      </div>
+    </div>
+    <a class="company-history__back" href="../index.html">Вернуться в архив</a>
   </main>
+  <dialog class="comic-viewer" id="comic-viewer" aria-labelledby="comic-viewer-title" data-comic-viewer>
+    <header class="comic-viewer__header">
+      <h2 class="comic-viewer__title" id="comic-viewer-title" data-viewer-title>Просмотр комикса</h2>
+      <button class="comic-viewer__zoom" type="button" aria-pressed="false" data-viewer-zoom>Увеличить</button>
+      <button class="comic-viewer__close" type="button" aria-label="Закрыть просмотр комикса" data-viewer-close autofocus>
+        <img src="../assets/icons/close.svg" width="24" height="24" alt="">
+      </button>
+    </header>
+    <div class="comic-viewer__stage" data-viewer-stage>
+      <img class="comic-viewer__image" src="../assets/images/comics/comic-1990-02.png" alt="" draggable="false" data-viewer-image>
+    </div>
+    <div class="comic-viewer__controls">
+      <button class="comic-viewer__arrow" type="button" aria-label="Предыдущий кадр" data-viewer-previous>
+        <img class="comic-reader__arrow-icon comic-reader__arrow-icon--previous" src="../assets/icons/comics-previous-later.svg" width="74" height="74" alt="">
+      </button>
+      <output class="comic-viewer__counter" aria-label="Текущий кадр и количество кадров" aria-live="polite" data-viewer-counter>02/02</output>
+      <button class="comic-viewer__arrow" type="button" aria-label="Следующий кадр" data-viewer-next>
+        <img class="comic-reader__arrow-icon" src="../assets/icons/comics-next.svg" width="74" height="74" alt="">
+      </button>
+    </div>
+  </dialog>
 </body>
 </html>

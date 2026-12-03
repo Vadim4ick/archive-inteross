@@ -1,0 +1,11 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="74" height="74" viewBox="0 0 74 74" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Frame 1000011427">
+<foreignObject x="-10.9" y="-10.9" width="95.8" height="95.8"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(5.45px);clip-path:url(#bgblur_0_0_10_clip_path);height:100%;width:100%"></div></foreignObject><circle id="Ellipse 2" data-figma-bg-blur-radius="10.9" cx="37" cy="37" r="37" fill="white" fill-opacity="0.4"/>
+<g id="basil:caret-left-outline">
+<path id="Vector" d="M32.6015 46.8158C32.2972 46.5111 32.1262 46.0981 32.1262 45.6674C32.1262 45.2368 32.2972 44.8238 32.6015 44.5191L40.1198 37.0008L32.6015 29.4824C32.4418 29.3337 32.3138 29.1543 32.2249 28.9549C32.1361 28.7556 32.0884 28.5404 32.0845 28.3222C32.0807 28.1041 32.1208 27.8873 32.2025 27.685C32.2843 27.4826 32.4059 27.2988 32.5602 27.1445C32.7145 26.9902 32.8983 26.8686 33.1007 26.7868C33.303 26.7051 33.5197 26.665 33.7379 26.6688C33.9561 26.6727 34.1713 26.7204 34.3706 26.8093C34.57 26.8981 34.7494 27.0261 34.8981 27.1858L43.5648 35.8524C43.8691 36.1571 44.04 36.5702 44.04 37.0008C44.04 37.4314 43.8691 37.8444 43.5648 38.1491L34.8981 46.8158C34.5934 47.1201 34.1804 47.291 33.7498 47.291C33.3192 47.291 32.9062 47.1201 32.6015 46.8158Z" fill-rule="evenodd" clip-rule="evenodd" fill="#0DBFD7"/>
+</g>
+</g>
+<defs>
+<clipPath id="bgblur_0_0_10_clip_path" transform="translate(10.9 10.9)"><circle cx="37" cy="37" r="37"/>
+</clipPath></defs>
+</svg>
