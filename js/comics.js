@@ -9,7 +9,6 @@
   const viewerCounter = viewer.querySelector('[data-viewer-counter]');
   const viewerPrevious = viewer.querySelector('[data-viewer-previous]');
   const viewerNext = viewer.querySelector('[data-viewer-next]');
-  const zoom = viewer.querySelector('[data-viewer-zoom]');
   const viewerStage = viewer.querySelector('[data-viewer-stage]');
   let active = null;
   let trigger = null;
@@ -90,9 +89,6 @@
       active = state;
       trigger = event.currentTarget;
       viewerTitle.textContent = state.title;
-      viewer.classList.remove('comic-viewer--zoomed');
-      zoom.setAttribute('aria-pressed', 'false');
-      zoom.textContent = 'Увеличить';
       render(state);
       document.documentElement.classList.add('comic-viewer-open');
       viewer.showModal();
@@ -103,14 +99,8 @@
   viewerPrevious.addEventListener('click', () => { if (active) move(active, -1); });
   viewerNext.addEventListener('click', () => { if (active) move(active, 1); });
   viewer.addEventListener('keydown', (event) => keyboard(event, active));
-  enableSwipe(viewerStage, () => viewer.classList.contains('comic-viewer--zoomed') ? null : active);
+  enableSwipe(viewerStage, () => active);
   viewer.querySelector('[data-viewer-close]').addEventListener('click', () => viewer.close());
-  zoom.addEventListener('click', () => {
-    const zoomed = viewer.classList.toggle('comic-viewer--zoomed');
-    zoom.setAttribute('aria-pressed', String(zoomed));
-    zoom.textContent = zoomed ? 'Вписать' : 'Увеличить';
-    viewerStage.scrollTo(0, 0);
-  });
   viewer.addEventListener('close', () => {
     document.documentElement.classList.remove('comic-viewer-open');
     active = null;

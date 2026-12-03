@@ -2,7 +2,7 @@
   --history-scroll-offset: 32px;
   max-width: var(--page-width);
   margin-inline: auto;
-  padding: 20px var(--page-padding) 40px;
+  padding: var(--page-padding-top) var(--page-padding) var(--page-padding-bottom);
 }
 
 .company-history__header {
@@ -21,44 +21,6 @@
   text-transform: uppercase;
   text-box-trim: trim-both;
   text-box-edge: cap alphabetic;
-}
-
-.history-comics {
-  position: relative;
-  flex: 0 0 249px;
-  width: 249px;
-  height: 67px;
-  text-decoration: none;
-}
-
-.history-comics__art {
-  position: absolute;
-  top: 1px;
-  left: -17px;
-  width: 205px;
-  height: 67px;
-  overflow: hidden;
-}
-
-.history-comics__image {
-  position: absolute;
-  top: -44.93%;
-  left: -45.54%;
-  width: 181.69%;
-  height: 163.77%;
-}
-
-.history-comics__label {
-  position: absolute;
-  top: 20px;
-  left: 60px;
-  padding: 3px 0 3px 8px;
-  background: var(--color-background);
-  font-size: 18px;
-  font-weight: 700;
-  line-height: 22px;
-  letter-spacing: 0.18px;
-  white-space: nowrap;
 }
 
 .company-history__intro {
@@ -124,7 +86,6 @@
 }
 
 .history-periods__link:focus-visible,
-.history-comics:focus-visible,
 .company-history__back:focus-visible {
   outline: 3px solid var(--color-text);
   outline-offset: 4px;
@@ -222,7 +183,7 @@
 @media (max-width: 767px) {
   .company-history {
     --history-scroll-offset: 100px;
-    padding-top: 104px;
+    margin-top: 67px;
   }
 
   .company-history__header {
@@ -236,10 +197,6 @@
     letter-spacing: 1px;
   }
 
-  .history-comics {
-    flex-basis: 67px;
-  }
-
   .company-history__intro {
     margin-bottom: 40px;
     font-size: 18px;
@@ -251,6 +208,7 @@
 
   .history-periods {
     position: fixed;
+    height: 67px;
     z-index: 5;
     top: 0;
     right: 0;

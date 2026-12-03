@@ -42,14 +42,13 @@
     const years = button.querySelector('.project-card__years').textContent.trim();
     const category = card.dataset.projectCategory;
     const filter = document.querySelector(`[data-project-filter="${category}"]`);
-    const image = button.querySelector('.project-card__image');
     const slug = button.dataset.projectId;
     const template = document.querySelector(`[data-project-details="${slug}"]`);
 
     trigger = button;
     title.textContent = name;
-    meta.textContent = `Реализованный проект · ${filter.textContent.trim()} · ${years}`;
-    logo.src = image.getAttribute('src').replace('/Прямоугольник/', '/Квадарт/');
+    meta.textContent = ['Реализованный проект', filter.textContent.trim(), years].filter(Boolean).join(' · ');
+    logo.src = button.dataset.projectLogo;
     body.replaceChildren();
 
     if (template) {

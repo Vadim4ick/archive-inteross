@@ -11,15 +11,9 @@
     --grid-row-gap: 20px;
   }
 
-  .archive {
-    padding-top: 28px;
-    padding-bottom: 20px;
-  }
-
   .archive__title {
     margin-bottom: 44px;
     font-size: clamp(54px, 12vw, 88px);
-    line-height: 0.8;
     letter-spacing: 2px;
   }
 

@@ -6,7 +6,7 @@
 .projects {
   max-width: var(--page-width);
   margin-inline: auto;
-  padding: 20px var(--page-padding) 40px;
+  padding: var(--page-padding-top) var(--page-padding) var(--page-padding-bottom);
 }
 
 .projects__title {
@@ -182,10 +182,6 @@
 }
 
 @media (max-width: 767px) {
-  .projects {
-    padding-top: 28px;
-  }
-
   .projects__title {
     margin-bottom: 40px;
     letter-spacing: 1px;

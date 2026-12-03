@@ -9,6 +9,7 @@
   <link rel="stylesheet" href="../css/reset.css">
   <link rel="stylesheet" href="../css/variables.css">
   <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/round-link.css">
   <link rel="stylesheet" href="../css/responsive.css">
   <link rel="stylesheet" href="../css/history.css">
   <link rel="stylesheet" href="../css/comics.css">
@@ -19,11 +20,11 @@
   <main class="company-history" aria-labelledby="comics-title">
     <header class="company-history__header">
       <h1 class="company-history__title" id="comics-title">История:<br>комиксы</h1>
-      <a class="history-comics history-comics--history" href="history.html">
-        <span class="history-comics__art" aria-hidden="true">
-          <img class="history-comics__image" src="../assets/images/comics/history-link.png" alt="">
+      <a class="round-link" href="history.html">
+        <span class="round-link__circle" aria-hidden="true">
+          <img class="round-link__icon" src="../assets/icons/arrow-up-right-white.svg" width="24" height="24" alt="">
         </span>
-        <span class="history-comics__label">История компании</span>
+        <span class="round-link__label">История компании</span>
       </a>
     </header>
     <p class="company-history__intro">«Интеррос» в течение всей своей деятельности во многом определял деловой климат новейшей России.</p>
@@ -198,7 +199,6 @@
   <dialog class="comic-viewer" id="comic-viewer" aria-labelledby="comic-viewer-title" data-comic-viewer>
     <header class="comic-viewer__header">
       <h2 class="comic-viewer__title" id="comic-viewer-title" data-viewer-title>Просмотр комикса</h2>
-      <button class="comic-viewer__zoom" type="button" aria-pressed="false" data-viewer-zoom>Увеличить</button>
       <button class="comic-viewer__close" type="button" aria-label="Закрыть просмотр комикса" data-viewer-close autofocus>
         <img src="../assets/icons/close.svg" width="24" height="24" alt="">
       </button>
