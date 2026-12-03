@@ -1,0 +1,112 @@
+body {
+  background: var(--color-background);
+  color: var(--color-text);
+  font-family: var(--font-family);
+  -webkit-font-smoothing: antialiased;
+}
+
+.archive {
+  width: 100%;
+  max-width: var(--page-width);
+  margin-inline: auto;
+  padding: var(--page-padding) var(--page-padding) 0;
+}
+
+.archive__title {
+  margin-bottom: 64px;
+  font-size: 100px;
+  font-weight: 700;
+  line-height: 0.66;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.archive__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--grid-row-gap) var(--grid-column-gap);
+}
+
+.archive__item {
+  min-width: 0;
+}
+
+.archive-card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  min-height: 341px;
+  height: 100%;
+  padding: 40px 14px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--card-radius);
+  text-decoration: none;
+  transition: background-color var(--transition-duration), border-color var(--transition-duration);
+}
+
+.archive-card__label {
+  min-width: 0;
+  font-size: 44px;
+  font-weight: 500;
+  line-height: 1.15;
+  letter-spacing: 0.18px;
+  overflow-wrap: anywhere;
+}
+
+.archive-card__icon {
+  flex: 0 0 39px;
+  transition: transform var(--transition-duration);
+}
+
+.archive-card:focus-visible,
+.section-page__back:focus-visible {
+  outline: 3px solid var(--color-text);
+  outline-offset: 5px;
+}
+
+.archive-card:active {
+  background: var(--color-border);
+}
+
+.section-page {
+  max-width: var(--page-width);
+  margin-inline: auto;
+  padding: 40px var(--page-padding);
+}
+
+.section-page__back {
+  display: inline-block;
+  margin-bottom: 64px;
+  font-size: 18px;
+  text-underline-offset: 5px;
+}
+
+.section-page__title {
+  font-size: clamp(36px, 6vw, 80px);
+  font-weight: 700;
+  line-height: 1.1;
+  overflow-wrap: anywhere;
+}
+
+@media (hover: hover) {
+  .archive-card:hover {
+    border-color: var(--color-text);
+    background: var(--color-hover);
+  }
+
+  .archive-card:hover .archive-card__icon {
+    transform: translateX(5px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .archive-card,
+  .archive-card__icon {
+    transition: none;
+  }
+
+  .archive-card:hover .archive-card__icon {
+    transform: none;
+  }
+}

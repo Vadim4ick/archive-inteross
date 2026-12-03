@@ -1,0 +1,54 @@
+@media (max-width: 1100px) {
+  .archive-card__label {
+    font-size: clamp(26px, 3.5vw, 40px);
+  }
+}
+
+@media (max-width: 767px) {
+  :root {
+    --page-padding: 16px;
+    --card-radius: 28px;
+    --grid-row-gap: 20px;
+  }
+
+  .archive {
+    padding-top: 28px;
+    padding-bottom: 20px;
+  }
+
+  .archive__title {
+    margin-bottom: 44px;
+    font-size: clamp(54px, 12vw, 88px);
+    line-height: 0.8;
+    letter-spacing: 2px;
+  }
+
+  .archive__grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .archive-card {
+    min-height: 220px;
+    gap: 16px;
+    padding: 32px 20px;
+  }
+
+  .archive-card__label {
+    font-size: clamp(26px, 5vw, 36px);
+  }
+
+  .section-page__back {
+    margin-bottom: 44px;
+  }
+}
+
+@media (max-width: 374px) {
+  .archive-card {
+    gap: 12px;
+    padding-inline: 14px;
+  }
+
+  .archive-card__label {
+    font-size: 23px;
+  }
+}

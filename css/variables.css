@@ -1,0 +1,13 @@
+:root {
+  --color-background: #fff;
+  --color-text: #41465b;
+  --color-border: #d7dfe9;
+  --color-hover: #f6f8fb;
+  --font-family: "Avenir Next", Avenir, Arial, sans-serif;
+  --page-width: 1240px;
+  --page-padding: 20px;
+  --card-radius: 40px;
+  --grid-column-gap: 30px;
+  --grid-row-gap: 36px;
+  --transition-duration: 180ms;
+}
