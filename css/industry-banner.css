@@ -1,0 +1,134 @@
+.industry-banner[hidden] {
+  display: none;
+}
+
+.industry-banner {
+  position: relative;
+  min-height: 312px;
+  margin-bottom: 64px;
+  padding: 46px 64px;
+  overflow: hidden;
+  border-radius: var(--card-radius);
+  background: radial-gradient(ellipse 96.32% 100% at 50% 100%, #41465b, #3c4155);
+  color: var(--color-background);
+}
+
+.industry-banner__content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  width: 564px;
+  max-width: 60%;
+}
+
+.industry-banner__title {
+  margin: 0;
+  font-size: 64px;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  overflow-wrap: anywhere;
+  text-box-trim: trim-both;
+  text-box-edge: cap alphabetic;
+}
+
+.industry-banner__quote {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  margin: 0;
+}
+
+.industry-banner__text {
+  font-size: 18px;
+  line-height: 1.4;
+  letter-spacing: 0.18px;
+  text-box-trim: trim-both;
+  text-box-edge: cap alphabetic;
+}
+
+.industry-banner__source {
+  color: rgb(255 255 255 / 82%);
+  font-size: 13px;
+  font-weight: 500;
+  font-style: italic;
+  line-height: 1.4;
+  letter-spacing: 0.18px;
+  text-box-trim: trim-both;
+  text-box-edge: cap alphabetic;
+}
+
+.industry-banner__art {
+  position: absolute;
+  bottom: 0;
+  right: 4px;
+  width: 482px;
+  height: 312px;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.industry-banner__image {
+  position: absolute;
+  top: -6.38%;
+  left: -10.58%;
+  width: 108.12%;
+  height: 167.03%;
+}
+
+@media (max-width: 1100px) {
+  .industry-banner {
+    padding: 40px;
+  }
+
+  .industry-banner__title {
+    font-size: 48px;
+    letter-spacing: 2px;
+  }
+
+  .industry-banner__art {
+    right: -60px;
+    width: 400px;
+    height: 259px;
+    top: auto;
+    bottom: 0;
+  }
+}
+
+@media (max-width: 767px) {
+  .industry-banner {
+    margin-bottom: 36px;
+    padding: 32px 24px 0;
+  }
+
+  .industry-banner__content {
+    width: 100%;
+    max-width: none;
+    gap: 24px;
+  }
+
+  .industry-banner__title {
+    font-size: clamp(26px, 6vw, 42px);
+    letter-spacing: 1px;
+  }
+
+  .industry-banner__quote {
+    gap: 24px;
+  }
+
+  .industry-banner__text {
+    font-size: 16px;
+  }
+
+  .industry-banner__art {
+    position: relative;
+    top: auto;
+    right: auto;
+    width: 300px;
+    height: 194px;
+    margin: 16px -24px 0 auto;
+  }
+}

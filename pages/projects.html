@@ -3,18 +3,176 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex">
-  <title>Проекты — Архив Интеррос</title>
+  <title>Реализованные проекты — Интеррос</title>
   <link rel="icon" href="../assets/icons/arrow-right.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../css/reset.css">
   <link rel="stylesheet" href="../css/variables.css">
   <link rel="stylesheet" href="../css/style.css">
   <link rel="stylesheet" href="../css/responsive.css">
+  <meta name="description" content="Архив реализованных проектов Интеррос с фильтрацией по отраслям.">
+  <link rel="stylesheet" href="../css/projects.css">
+  <link rel="stylesheet" href="../css/industry-banner.css">
+  <script src="../js/projects.js" defer></script>
 </head>
 <body>
-  <main class="section-page">
-    <a class="section-page__back" href="../index.html">Вернуться в архив</a>
-    <h1 class="section-page__title">Проекты</h1>
+  <main class="projects" aria-labelledby="projects-title">
+    <h1 class="projects__title" id="projects-title">Реализованные<br>проекты</h1>
+    <div class="projects__filters" role="group" aria-label="Фильтр по отрасли" data-project-filters hidden>
+      <button class="projects__filter projects__filter--active" type="button" aria-pressed="true" aria-controls="project-grid" data-project-filter="all">Все отрасли</button>
+      <button class="projects__filter" type="button" aria-pressed="false" aria-controls="project-grid" data-project-filter="finance">Финансы</button>
+      <button class="projects__filter" type="button" aria-pressed="false" aria-controls="project-grid" data-project-filter="metallurgy">Металлургия</button>
+      <button class="projects__filter" type="button" aria-pressed="false" aria-controls="project-grid" data-project-filter="oil-gas">Нефтегаз</button>
+      <button class="projects__filter" type="button" aria-pressed="false" aria-controls="project-grid" data-project-filter="engineering">Машиностроение</button>
+      <button class="projects__filter" type="button" aria-pressed="false" aria-controls="project-grid" data-project-filter="transport">Транспорт и логистика</button>
+      <button class="projects__filter" type="button" aria-pressed="false" aria-controls="project-grid" data-project-filter="development">Девелопмент и ЖКХ</button>
+      <button class="projects__filter" type="button" aria-pressed="false" aria-controls="project-grid" data-project-filter="media">Медиа и развлечения</button>
+    </div>
+    <section class="industry-banner" aria-labelledby="industry-title" data-industry-banner hidden>
+      <div class="industry-banner__content">
+        <h2 class="industry-banner__title" id="industry-title" data-industry-title>Все отрасли</h2>
+        <blockquote class="industry-banner__quote">
+          <p class="industry-banner__text">«Рынки, инвесторы, потребители ценят больше всего революционные инновации, суперуспех. Это черта нового времени. С другой стороны, как только ты перестаешь удивлять мир, все падает».</p>
+          <footer class="industry-banner__source">Владимир Потанин,<br>Forbes, 07.2012</footer>
+        </blockquote>
+      </div>
+      <div class="industry-banner__art" aria-hidden="true">
+        <img class="industry-banner__image" src="../assets/images/projects/interros-coins.png" width="1254" height="1254" alt="" decoding="async">
+      </div>
+    </section>
+    <p class="projects__status" role="status" aria-live="polite" aria-atomic="true" data-project-status>Все отрасли. Показано проектов: 10</p>
+    <ul class="projects__grid" id="project-grid" aria-label="Реализованные проекты">
+      <li class="projects__item" data-project-category="finance">
+        <a class="project-card" href="projects/rosbank-2011.html" aria-labelledby="project-title-rosbank-2011">
+          <div class="project-card__content">
+            <div class="project-card__header">
+              <p class="project-card__years">1998–2011</p>
+              <img class="project-card__arrow" src="../assets/icons/project-arrow.svg" width="24" height="24" alt="">
+            </div>
+            <h2 class="project-card__title" id="project-title-rosbank-2011">Росбанк (до 2011)</h2>
+            <p class="project-card__description">Создание и развитие одного из крупнейших частных банков России.</p>
+          </div>
+          <img class="project-card__image" src="../assets/images/projects/Прямоугольник/Финансы - 01.png" width="542" height="274" alt="" decoding="async">
+        </a>
+      </li>
+      <li class="projects__item" data-project-category="finance">
+        <a class="project-card" href="projects/mfk.html" aria-labelledby="project-title-mfk">
+          <div class="project-card__content">
+            <div class="project-card__header">
+              <p class="project-card__years">1990 - 1998</p>
+              <img class="project-card__arrow" src="../assets/icons/project-arrow.svg" width="24" height="24" alt="">
+            </div>
+            <h2 class="project-card__title" id="project-title-mfk">МФК</h2>
+            <p class="project-card__description">Сопровождение российских и международных финансовых сделок.</p>
+          </div>
+          <img class="project-card__image" src="../assets/images/projects/Прямоугольник/Финансы - 02.png" width="540" height="273" alt="" decoding="async">
+        </a>
+      </li>
+      <li class="projects__item" data-project-category="finance">
+        <a class="project-card" href="projects/onexim-bank.html" aria-labelledby="project-title-onexim-bank">
+          <div class="project-card__content">
+            <div class="project-card__header">
+              <p class="project-card__years">1993 - 2000</p>
+              <img class="project-card__arrow" src="../assets/icons/project-arrow.svg" width="24" height="24" alt="">
+            </div>
+            <h2 class="project-card__title" id="project-title-onexim-bank">Онэксим-банк</h2>
+            <p class="project-card__description">Частный банк для обслуживания внешнеэкономических сделок.</p>
+          </div>
+          <img class="project-card__image" src="../assets/images/projects/Прямоугольник/Финансы - 03.png" width="540" height="273" alt="" decoding="async">
+        </a>
+      </li>
+      <li class="projects__item" data-project-category="finance">
+        <a class="project-card" href="projects/soglasie.html" aria-labelledby="project-title-soglasie">
+          <div class="project-card__content">
+            <div class="project-card__header">
+              <p class="project-card__years">1993 - 2008</p>
+              <img class="project-card__arrow" src="../assets/icons/project-arrow.svg" width="24" height="24" alt="">
+            </div>
+            <h2 class="project-card__title" id="project-title-soglasie">Согласие</h2>
+            <p class="project-card__description">Один из пионеров российского рынка страховых услуг.</p>
+          </div>
+          <img class="project-card__image" src="../assets/images/projects/Прямоугольник/Финансы - 04.png" width="540" height="273" alt="" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li class="projects__item" data-project-category="finance">
+        <a class="project-card" href="projects/interros-dostoinstvo.html" aria-labelledby="project-title-interros-dostoinstvo">
+          <div class="project-card__content">
+            <div class="project-card__header">
+              <p class="project-card__years">1993 - 2006</p>
+              <img class="project-card__arrow" src="../assets/icons/project-arrow.svg" width="24" height="24" alt="">
+            </div>
+            <h2 class="project-card__title" id="project-title-interros-dostoinstvo">Интеррос-Достоинство</h2>
+            <p class="project-card__description">Негосударственный пенсионный фонд, основанный в 1993 году.</p>
+          </div>
+          <img class="project-card__image" src="../assets/images/projects/Прямоугольник/Финансы - 05.png" width="542" height="274" alt="" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li class="projects__item" data-project-category="finance">
+        <a class="project-card" href="projects/interros-leasing.html" aria-labelledby="project-title-interros-leasing">
+          <div class="project-card__content">
+            <div class="project-card__header">
+              <p class="project-card__years">1993 - 2007</p>
+              <img class="project-card__arrow" src="../assets/icons/project-arrow.svg" width="24" height="24" alt="">
+            </div>
+            <h2 class="project-card__title" id="project-title-interros-leasing">Интеррос-Лизинг</h2>
+            <p class="project-card__description">Один из участников формирования российского рынка лизинга.</p>
+          </div>
+          <img class="project-card__image" src="../assets/images/projects/Прямоугольник/Финансы - 06.png" width="540" height="273" alt="" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li class="projects__item" data-project-category="finance">
+        <a class="project-card" href="projects/atomyze.html" aria-labelledby="project-title-atomyze">
+          <div class="project-card__content">
+            <div class="project-card__header">
+              <p class="project-card__years">2021</p>
+              <img class="project-card__arrow" src="../assets/icons/project-arrow.svg" width="24" height="24" alt="">
+            </div>
+            <h2 class="project-card__title" id="project-title-atomyze">Атомайз</h2>
+            <p class="project-card__description">Первая в России платформа с допуском к выпуску ЦФА.</p>
+          </div>
+          <img class="project-card__image" src="../assets/images/projects/Прямоугольник/Финансы - 07.png" width="540" height="273" alt="" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li class="projects__item" data-project-category="finance">
+        <a class="project-card" href="projects/rosbank.html" aria-labelledby="project-title-rosbank">
+          <div class="project-card__content">
+            <div class="project-card__header">
+              <p class="project-card__years">2022</p>
+              <img class="project-card__arrow" src="../assets/icons/project-arrow.svg" width="24" height="24" alt="">
+            </div>
+            <h2 class="project-card__title" id="project-title-rosbank">Росбанк</h2>
+            <p class="project-card__description">Крупный российский банк для частных и корпоративных клиентов.</p>
+          </div>
+          <img class="project-card__image" src="../assets/images/projects/Прямоугольник/Финансы - 08.png" width="540" height="273" alt="" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li class="projects__item" data-project-category="metallurgy">
+        <a class="project-card" href="projects/polyus.html" aria-labelledby="project-title-polyus">
+          <div class="project-card__content">
+            <div class="project-card__header">
+              <p class="project-card__years">2005 - 2009</p>
+              <img class="project-card__arrow" src="../assets/icons/project-arrow.svg" width="24" height="24" alt="">
+            </div>
+            <h2 class="project-card__title" id="project-title-polyus">Полюс Золото</h2>
+            <p class="project-card__description">Создание и развитие одного из крупнейших частных банков России.</p>
+          </div>
+          <img class="project-card__image" src="../assets/images/projects/Прямоугольник/Металлургия - 01.png" width="540" height="273" alt="" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li class="projects__item" data-project-category="metallurgy">
+        <a class="project-card" href="projects/nlmk.html" aria-labelledby="project-title-nlmk">
+          <div class="project-card__content">
+            <div class="project-card__header">
+              <p class="project-card__years">1993 - 2002</p>
+              <img class="project-card__arrow" src="../assets/icons/project-arrow.svg" width="24" height="24" alt="">
+            </div>
+            <h2 class="project-card__title" id="project-title-nlmk">НЛМК</h2>
+            <p class="project-card__description">Сопровождение российских и международных финансовых сделок.</p>
+          </div>
+          <img class="project-card__image" src="../assets/images/projects/Прямоугольник/Металлургия - 02.png" width="540" height="273" alt="" loading="lazy" decoding="async">
+        </a>
+      </li>
+    </ul>
+    <a class="projects__back" href="../index.html">Вернуться в архив</a>
   </main>
 </body>
 </html>
