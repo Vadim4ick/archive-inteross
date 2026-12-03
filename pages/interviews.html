@@ -3,18 +3,109 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex">
-  <title>Интервью — Архив Интеррос</title>
+  <meta name="description" content="Архив интервью Владимира Потанина: публикации и беседы со СМИ.">
+  <title>Интервью — Интеррос</title>
   <link rel="icon" href="../assets/icons/arrow-right.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../css/reset.css">
   <link rel="stylesheet" href="../css/variables.css">
   <link rel="stylesheet" href="../css/style.css">
   <link rel="stylesheet" href="../css/responsive.css">
+  <link rel="stylesheet" href="../css/interviews.css">
 </head>
 <body>
-  <main class="section-page">
-    <a class="section-page__back" href="../index.html">Вернуться в архив</a>
-    <h1 class="section-page__title">Интервью</h1>
+  <main class="interviews" aria-labelledby="interviews-title">
+    <header class="interviews__header">
+      <h1 class="interviews__title" id="interviews-title">Интервью</h1>
+      <a class="interviews__press" href="interviews.html" aria-label="Пресс-служба">
+        <img class="interviews__press-image" src="../assets/images/interviews/press-service.png" alt="">
+      </a>
+    </header>
+    <ul class="interviews__grid" aria-label="Интервью Владимира Потанина">
+      <li class="interviews__item">
+        <article>
+          <a class="interview-card" href="interviews.html" aria-labelledby="interview-title-1">
+            <div class="interview-card__media">
+              <img class="interview-card__image" src="../assets/images/interviews/interview-1.png" width="380" height="220" alt="" decoding="async">
+              <time class="interview-card__date" datetime="2025-04-07">07.04.2025</time>
+            </div>
+            <div class="interview-card__body">
+              <h2 class="interview-card__title" id="interview-title-1">Потанин: «Овечкин пишет историю, как Гагарин» — интервью «Матч ТВ»</h2>
+            </div>
+          </a>
+        </article>
+      </li>
+      <li class="interviews__item">
+        <article>
+          <a class="interview-card" href="interviews.html" aria-labelledby="interview-title-2">
+            <div class="interview-card__media">
+              <img class="interview-card__image" src="../assets/images/interviews/interview-2.png" width="380" height="220" alt="" decoding="async">
+              <time class="interview-card__date" datetime="2025-01-20">20.01.2025</time>
+            </div>
+            <div class="interview-card__body">
+              <h2 class="interview-card__title" id="interview-title-2">Владимир Потанин — «Комсомольской правде»: «Рад, что кинематограф избавляется от стереотипов в отношении предпринимателей»</h2>
+            </div>
+          </a>
+        </article>
+      </li>
+      <li class="interviews__item">
+        <article>
+          <a class="interview-card" href="interviews.html" aria-labelledby="interview-title-3">
+            <div class="interview-card__media">
+              <img class="interview-card__image" src="../assets/images/interviews/interview-3.png" width="380" height="220" alt="" decoding="async">
+              <time class="interview-card__date" datetime="2023-01-23">23.01.2023</time>
+            </div>
+            <div class="interview-card__body">
+              <h2 class="interview-card__title" id="interview-title-3">Владимир Потанин — РБК: «Не надо конфискаций, не надо национализации»</h2>
+            </div>
+          </a>
+        </article>
+      </li>
+      <li class="interviews__item">
+        <article>
+          <a class="interview-card" href="interviews.html" aria-labelledby="interview-title-4">
+            <div class="interview-card__media">
+              <img class="interview-card__image" src="../assets/images/interviews/interview-4.png" width="380" height="220" alt="" loading="lazy" decoding="async">
+              <time class="interview-card__date" datetime="2022-12-16">16.12.2022</time>
+            </div>
+            <div class="interview-card__body">
+              <h2 class="interview-card__title" id="interview-title-4">Владимир Потанин — МАТЧ-ТВ: «Роналду хорош, но Месси делает всю команду хорошей. В этом их разница»</h2>
+            </div>
+          </a>
+        </article>
+      </li>
+      <li class="interviews__item">
+        <article>
+          <a class="interview-card" href="interviews.html" aria-labelledby="interview-title-5">
+            <div class="interview-card__media">
+              <img class="interview-card__image" src="../assets/images/interviews/interview-5.png" width="380" height="220" alt="" loading="lazy" decoding="async">
+              <time class="interview-card__date" datetime="2022-09-17">17.09.2022</time>
+            </div>
+            <div class="interview-card__body">
+              <h2 class="interview-card__title" id="interview-title-5">Владимир Потанин — РБК: «Хотелось бы, чтобы 25% «Норникеля» вернулись людям»</h2>
+            </div>
+          </a>
+        </article>
+      </li>
+      <li class="interviews__item">
+        <article>
+          <a class="interview-card" href="interviews.html" aria-labelledby="interview-title-6">
+            <div class="interview-card__media">
+              <img class="interview-card__image" src="../assets/images/interviews/interview-6.png" width="380" height="220" alt="" loading="lazy" decoding="async">
+              <time class="interview-card__date" datetime="2022-07-05">05.07.2022</time>
+            </div>
+            <div class="interview-card__body">
+              <h2 class="interview-card__title" id="interview-title-6">В. Потанин — РБК: «Я готов разговаривать о слиянии UC Rusal и «Норникеля»</h2>
+            </div>
+          </a>
+        </article>
+      </li>
+    </ul>
+    <nav class="interviews-pagination" aria-label="Страницы интервью">
+      <button class="interviews-pagination__button" type="button" disabled>Назад</button>
+      <span class="interviews-pagination__current" aria-current="page" aria-label="Страница 1 из 1">1</span>
+      <button class="interviews-pagination__button" type="button" disabled>Вперед</button>
+    </nav>
+    <a class="interviews__back" href="../index.html">Вернуться в архив</a>
   </main>
 </body>
 </html>
