@@ -31,7 +31,7 @@
     }
 
     dialog.addEventListener('transitionend', finishClose);
-    const duration = parseFloat(getComputedStyle(dialog).getPropertyValue('--dialog-duration'));
+    const duration = Math.max(...getComputedStyle(dialog).transitionDuration.split(',').map((value) => parseFloat(value) * 1000));
     closeTimer = setTimeout(finishClose, duration + 50);
   }
 

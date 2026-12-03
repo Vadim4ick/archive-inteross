@@ -8,9 +8,9 @@
   margin-bottom: 64px;
   padding: 46px 64px;
   overflow: hidden;
-  border-radius: var(--card-radius);
+  border-radius: 40px;
   background: radial-gradient(ellipse 96.32% 100% at 50% 100%, #41465b, #3c4155);
-  color: var(--color-background);
+  color: #fff;
 }
 
 .industry-banner__content {
@@ -100,6 +100,7 @@
 
 @media (max-width: 767px) {
   .industry-banner {
+    border-radius: 28px;
     margin-bottom: 36px;
     padding: 32px 24px 0;
   }

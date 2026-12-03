@@ -3,7 +3,6 @@
 }
 
 .project-dialog {
-  --dialog-duration: 360ms;
   position: fixed;
   inset: 0 0 0 auto;
   width: 660px;
@@ -15,13 +14,14 @@
   overflow-y: auto;
   overscroll-behavior: contain;
   border: 0;
-  background: var(--color-background);
-  color: var(--color-text);
-  font-family: var(--font-family);
+  background: #fff;
+  color: #41465b;
   scrollbar-width: thin;
   transform: translateX(100%);
   opacity: 0;
-  transition: transform var(--dialog-duration) cubic-bezier(0.22, 1, 0.36, 1), opacity var(--dialog-duration) ease;
+  transition:
+    transform 360ms cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 360ms ease;
 }
 
 .project-dialog--visible {
@@ -32,7 +32,7 @@
 .project-dialog::backdrop {
   background: rgb(0 0 0 / 20%);
   opacity: 0;
-  transition: opacity var(--dialog-duration) ease;
+  transition: opacity 360ms ease;
 }
 
 .project-dialog--visible::backdrop {
@@ -55,7 +55,7 @@
 }
 
 .project-dialog__meta {
-  color: var(--color-project-year);
+  color: #0dbfd7;
   font-size: 16px;
   font-weight: 700;
   line-height: 1.4;
@@ -70,9 +70,9 @@
   width: 58px;
   height: 58px;
   padding: 16px;
-  border: 1px solid var(--color-border);
+  border: 1px solid #d7dfe9;
   border-radius: 50%;
-  background: var(--color-background);
+  background: #fff;
   cursor: pointer;
 }
 
@@ -112,7 +112,7 @@
 
 .project-dialog__section--divided {
   padding-top: 46px;
-  border-top: 1px solid var(--color-border);
+  border-top: 1px solid #d7dfe9;
 }
 
 .project-dialog__subtitle {
@@ -136,7 +136,7 @@
 
 .project-dialog__value {
   margin-bottom: 20px;
-  color: var(--color-project-year);
+  color: #0dbfd7;
   font-size: 36px;
   font-weight: 700;
   line-height: 1.2;
@@ -182,7 +182,7 @@
 
 .project-dialog__year {
   margin: 0 0 32px;
-  color: var(--color-project-year);
+  color: #0dbfd7;
   font-size: 24px;
   font-weight: 500;
   line-height: 1.2;
@@ -199,21 +199,21 @@
   gap: 10px;
   margin-top: 14px;
   padding: 16px 22px;
-  border: 1px solid var(--color-border);
+  border: 1px solid #d7dfe9;
   border-radius: 50px;
   text-decoration: none;
 }
 
 .project-dialog__close:focus-visible,
 .project-dialog__website:focus-visible {
-  outline: 3px solid var(--color-text);
+  outline: 3px solid #41465b;
   outline-offset: 4px;
 }
 
 @media (hover: hover) {
   .project-dialog__close:hover,
   .project-dialog__website:hover {
-    background: var(--color-hover);
+    background: #f6f8fb;
   }
 }
 

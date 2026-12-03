@@ -5,13 +5,19 @@
 }
 
 @media (max-width: 767px) {
-  :root {
-    --page-padding: 16px;
-    --card-radius: 28px;
-    --grid-row-gap: 20px;
+  .archive,
+  .section-page {
+    padding-inline: 16px;
   }
 
-  .archive__title {
+  .archive-card {
+    border-radius: 28px;
+  }
+
+  .archive__grid {
+    row-gap: 20px;
+  }
+.archive__title {
     margin-bottom: 44px;
     font-size: clamp(54px, 12vw, 88px);
     letter-spacing: 2px;

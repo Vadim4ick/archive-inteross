@@ -4,9 +4,9 @@
 }
 
 .projects {
-  max-width: var(--page-width);
+  max-width: 1240px;
   margin-inline: auto;
-  padding: var(--page-padding-top) var(--page-padding) var(--page-padding-bottom);
+  padding: 30px 20px 45px;
 }
 
 .projects__title {
@@ -36,17 +36,23 @@
   padding: 12px 22px;
   border: 0;
   border-radius: 50px;
-  background: var(--color-filter-background);
-  color: var(--color-text);
-  font: 500 18px / 20px var(--font-family);
+  background: #eff0f1;
+  color: #41465b;
+  font:
+    500 18px / 20px "Avenir Next",
+    Avenir,
+    Arial,
+    sans-serif;
   letter-spacing: 0.18px;
   cursor: pointer;
-  transition: background-color var(--transition-duration), color var(--transition-duration);
+  transition:
+    background-color 180ms,
+    color 180ms;
 }
 
 .projects__filter--active {
-  background: var(--color-text);
-  color: var(--color-background);
+  background: #41465b;
+  color: #fff;
 }
 
 .projects__grid {
@@ -63,14 +69,13 @@
   width: 100%;
   padding: 14px;
   border: 0;
-  border-radius: var(--card-radius);
-  background: var(--color-background);
+  border-radius: 40px;
+  background: #fff;
   box-shadow: 0 4px 6.95px rgb(60 65 85 / 9%);
-  color: var(--color-text);
-  font-family: inherit;
+  color: #41465b;
   text-align: left;
   cursor: pointer;
-  transition: box-shadow var(--transition-duration);
+  transition: box-shadow 180ms;
 }
 
 .project-card__content {
@@ -91,7 +96,7 @@
 }
 
 .project-card__years {
-  color: var(--color-project-year);
+  color: #0dbfd7;
   font-size: 18px;
   font-weight: 700;
   line-height: 1;
@@ -100,7 +105,7 @@
 
 .project-card__arrow {
   flex: 0 0 24px;
-  transition: transform var(--transition-duration);
+  transition: transform 180ms;
 }
 
 .project-card__title {
@@ -150,14 +155,14 @@
 .projects__filter:focus-visible,
 .projects__back:focus-visible,
 .project-card:focus-visible {
-  outline: 3px solid var(--color-text);
+  outline: 3px solid #41465b;
   outline-offset: 5px;
 }
 
 @media (hover: hover) {
   .projects__filter:not(.projects__filter--active):hover {
-    background: var(--color-border);
-    color: var(--color-text);
+    background: #d7dfe9;
+    color: #41465b;
   }
 
   .project-card:hover {
@@ -182,6 +187,9 @@
 }
 
 @media (max-width: 767px) {
+  .projects {
+    padding-inline: 16px;
+  }
   .projects__title {
     margin-bottom: 40px;
     letter-spacing: 1px;
@@ -203,6 +211,7 @@
   }
 
   .project-card {
+    border-radius: 28px;
     min-height: 0;
   }
 

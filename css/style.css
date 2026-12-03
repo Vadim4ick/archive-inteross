@@ -1,15 +1,14 @@
 body {
-  background: var(--color-background);
-  color: var(--color-text);
-  font-family: var(--font-family);
+  background: #fff;
+  color: #41465b;
   -webkit-font-smoothing: antialiased;
 }
 
 .archive {
   width: 100%;
-  max-width: var(--page-width);
+  max-width: 1240px;
   margin-inline: auto;
-  padding: var(--page-padding-top) var(--page-padding) var(--page-padding-bottom);
+  padding: 30px 20px 45px;
 }
 
 .archive__title {
@@ -26,7 +25,7 @@ body {
 .archive__grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: var(--grid-row-gap) var(--grid-column-gap);
+  gap: 36px 30px;
 }
 
 .archive__item {
@@ -41,10 +40,12 @@ body {
   min-height: 341px;
   height: 100%;
   padding: 40px 14px;
-  border: 1px solid var(--color-border);
-  border-radius: var(--card-radius);
+  border: 1px solid #d7dfe9;
+  border-radius: 40px;
   text-decoration: none;
-  transition: background-color var(--transition-duration), border-color var(--transition-duration);
+  transition:
+    background-color 180ms,
+    border-color 180ms;
 }
 
 .archive-card__label {
@@ -58,23 +59,23 @@ body {
 
 .archive-card__icon {
   flex: 0 0 39px;
-  transition: transform var(--transition-duration);
+  transition: transform 180ms;
 }
 
 .archive-card:focus-visible,
 .section-page__back:focus-visible {
-  outline: 3px solid var(--color-text);
+  outline: 3px solid #41465b;
   outline-offset: 5px;
 }
 
 .archive-card:active {
-  background: var(--color-border);
+  background: #d7dfe9;
 }
 
 .section-page {
-  max-width: var(--page-width);
+  max-width: 1240px;
   margin-inline: auto;
-  padding: var(--page-padding-top) var(--page-padding) var(--page-padding-bottom);
+  padding: 30px 20px 45px;
 }
 
 .section-page__back {
@@ -93,8 +94,8 @@ body {
 
 @media (hover: hover) {
   .archive-card:hover {
-    border-color: var(--color-text);
-    background: var(--color-hover);
+    border-color: #41465b;
+    background: #f6f8fb;
   }
 
   .archive-card:hover .archive-card__icon {
