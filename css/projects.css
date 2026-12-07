@@ -145,15 +145,7 @@
   white-space: nowrap;
 }
 
-.projects__back {
-  display: inline-block;
-  margin-top: 40px;
-  font-size: 18px;
-  text-underline-offset: 5px;
-}
-
 .projects__filter:focus-visible,
-.projects__back:focus-visible,
 .project-card:focus-visible {
   outline: 3px solid #41465b;
   outline-offset: 5px;

@@ -85,8 +85,7 @@
   cursor: default;
 }
 
-.history-periods__link:focus-visible,
-.company-history__back:focus-visible {
+.history-periods__link:focus-visible {
   outline: 3px solid #41465b;
   outline-offset: 4px;
 }
@@ -150,13 +149,6 @@
 .history-entry__text {
   font-size: 18px;
   line-height: 1.4;
-}
-
-.company-history__back {
-  display: inline-block;
-  margin-top: 48px;
-  font-size: 18px;
-  text-underline-offset: 5px;
 }
 
 @media (max-width: 1100px) {

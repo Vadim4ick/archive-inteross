@@ -111,15 +111,7 @@
   font-size: 14px;
 }
 
-.interviews__back {
-  display: inline-block;
-  margin-top: 40px;
-  font-size: 18px;
-  text-underline-offset: 5px;
-}
-
-.interview-card:focus-visible,
-.interviews__back:focus-visible {
+.interview-card:focus-visible {
   outline: 3px solid #41465b;
   outline-offset: 5px;
 }
