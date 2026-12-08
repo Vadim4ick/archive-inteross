@@ -41,7 +41,7 @@
 
 .history-periods {
   position: sticky;
-  top: 32px;
+  top: 100px;
   max-height: calc(100dvh - 64px);
   overflow-y: auto;
   scrollbar-width: thin;
