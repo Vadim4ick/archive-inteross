@@ -6,7 +6,7 @@
 .projects {
   max-width: 1240px;
   margin-inline: auto;
-  padding: 30px 20px 45px;
+  padding: 120px 20px 135px;
 }
 
 .projects__title {
@@ -229,5 +229,12 @@
 
   .project-card:hover .project-card__arrow {
     transform: none;
+  }
+}
+
+@media (width < 800px) {
+  .projects {
+    padding-top: 80px;
+    padding-bottom: 30px;
   }
 }

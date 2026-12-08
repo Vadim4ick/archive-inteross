@@ -8,7 +8,7 @@ body {
   width: 100%;
   max-width: 1240px;
   margin-inline: auto;
-  padding: 30px 20px 45px;
+  padding: 120px 20px 135px;
 }
 
 .archive__title {
@@ -75,7 +75,7 @@ body {
 .section-page {
   max-width: 1240px;
   margin-inline: auto;
-  padding: 30px 20px 45px;
+  padding: 120px 20px 135px;
 }
 
 .section-page__back {
@@ -111,5 +111,13 @@ body {
 
   .archive-card:hover .archive-card__icon {
     transform: none;
+  }
+}
+
+@media (width < 800px) {
+  .archive,
+  .section-page {
+    padding-top: 80px;
+    padding-bottom: 30px;
   }
 }

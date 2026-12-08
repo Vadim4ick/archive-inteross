@@ -1,7 +1,7 @@
 .interviews {
   max-width: 1240px;
   margin-inline: auto;
-  padding: 30px 20px 45px;
+  padding: 120px 20px 135px;
 }
 
 .interviews__header {
@@ -180,5 +180,12 @@
 @media (prefers-reduced-motion: reduce) {
   .interview-card {
     transition: none;
+  }
+}
+
+@media (width < 800px) {
+  .interviews {
+    padding-top: 80px;
+    padding-bottom: 30px;
   }
 }
