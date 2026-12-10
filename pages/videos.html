@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Видеоархив Интеррос: интервью Владимира Потанина, Восточный экономический форум и олимпийские проекты.">
+  <title>Видео — Интеррос</title>
+  <link rel="icon" href="../assets/icons/arrow-right.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../не переносить/reset.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/round-link.css">
+  <link rel="stylesheet" href="../css/interviews.css">
+  <link rel="stylesheet" href="../css/videos.css">
+  <script src="../js/videos.js" defer></script>
+</head>
+<body>
+  <main class="videos" aria-labelledby="videos-title">
+    <header class="videos__header">
+      <h1 class="videos__title" id="videos-title">Видео</h1>
+      <a class="round-link" href="https://www.interros.ru/company/contacts/">
+        <span class="round-link__circle" aria-hidden="true">
+          <img class="round-link__icon" src="../assets/icons/arrow-up-right-white.svg" width="24" height="24" alt="">
+        </span>
+        <span class="round-link__label">Пресс-служба</span>
+      </a>
+    </header>
+    <div class="videos__filters" role="group" aria-label="Категории видео" data-video-filters hidden>
+      <button class="videos__filter" type="button" data-video-filter="wef-2023" aria-pressed="false" aria-controls="video-grid"><span>ВЭФ-2023</span></button>
+      <button class="videos__filter" type="button" data-video-filter="wef-2022" aria-pressed="false" aria-controls="video-grid"><span>ВЭФ-2022</span></button>
+      <button class="videos__filter" type="button" data-video-filter="interviews" aria-pressed="true" aria-controls="video-grid"><span>Интервью Владимира Потанина</span></button>
+      <button class="videos__filter" type="button" data-video-filter="olympic-collection" aria-pressed="false" aria-controls="video-grid"><span>Олимпийская коллекция Владимира Потанина</span></button>
+      <button class="videos__filter" type="button" data-video-filter="olympic-venues" aria-pressed="false" aria-controls="video-grid"><span>Олимпийские объекты</span></button>
+    </div>
+    <p class="videos__status" role="status" aria-live="polite" aria-atomic="true" data-video-status></p>
+    <ul class="interviews__grid videos__grid" id="video-grid" aria-label="Видеоматериалы">
+      <li data-video-category="interviews">
+        <article>
+          <a class="interview-card video-card" href="video.html" aria-labelledby="video-title-1">
+            <div class="interview-card__media video-card__media">
+              <img class="interview-card__image video-card__poster video-card__image--first" src="../assets/images/videos/video-1.png" width="380" height="220" alt="" decoding="async">
+              <time class="interview-card__date" datetime="2023-01-22">22.01.2023</time>
+            </div>
+            <div class="interview-card__body">
+              <h2 class="interview-card__title video-card__title" id="video-title-1">Владимир Потанин выступил против конфискации активов недружественных стран и имущества уехавших граждан</h2>
+            </div>
+          </a>
+        </article>
+      </li>
+      <li data-video-category="interviews">
+        <article>
+          <a class="interview-card video-card" href="video-2.html" aria-labelledby="video-title-2">
+            <div class="interview-card__media video-card__media">
+              <img class="interview-card__image video-card__poster" src="../assets/images/videos/video-2.png" width="380" height="220" alt="" decoding="async">
+              <time class="interview-card__date" datetime="2022-09-17">17.09.2022</time>
+            </div>
+            <div class="interview-card__body">
+              <h2 class="interview-card__title video-card__title" id="video-title-2">Владимир Потанин — РБК: «Хотелось бы, чтобы 25% «Норникеля» вернулись людям»</h2>
+            </div>
+          </a>
+        </article>
+      </li>
+      <li data-video-category="interviews">
+        <article>
+          <a class="interview-card video-card" href="video-3.html" aria-labelledby="video-title-3">
+            <div class="interview-card__media video-card__media">
+              <img class="interview-card__image video-card__poster" src="../assets/images/videos/video-3-background.png" width="589" height="331" alt="" decoding="async">
+              <img class="interview-card__image video-card__poster" src="../assets/images/videos/video-3.png" width="380" height="220" alt="" decoding="async">
+              <time class="interview-card__date" datetime="2022-06-17">17.06.2022</time>
+            </div>
+            <div class="interview-card__body">
+              <h2 class="interview-card__title video-card__title" id="video-title-3">Владимир Потанин о «закручивании гаек», национализации и антикризисном управлении в «Норникеле»</h2>
+            </div>
+          </a>
+        </article>
+      </li>
+    </ul>
+  </main>
+</body>
+</html>

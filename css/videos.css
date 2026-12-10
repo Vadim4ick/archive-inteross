@@ -1,0 +1,83 @@
+.videos {
+  max-width: 1240px;
+  margin-inline: auto;
+  padding: 120px 20px 135px;
+  font-family: "Avenir Next", Avenir, Arial, sans-serif;
+}
+
+.videos__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 32px;
+  margin-bottom: 64px;
+}
+
+.videos__title {
+  font-size: 100px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  text-box-trim: trim-both;
+  text-box-edge: cap alphabetic;
+}
+
+.videos__filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 64px;
+}
+
+.videos__filter {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  max-width: 100%;
+  padding: 16px 22px;
+  border: 0;
+  border-radius: 50px;
+  background: #eff0f1;
+  color: #41465b;
+  font: 500 18px / 1.2 "Avenir Next", Avenir, Arial, sans-serif;
+  letter-spacing: 0.18px;
+  text-align: left;
+  cursor: pointer;
+  transition: background-color 180ms, color 180ms;
+}
+
+.videos__filter span {
+  text-box-trim: trim-both;
+  text-box-edge: cap alphabetic;
+}
+
+.videos__filter[aria-pressed="true"] { background: #41465b; color: #fff; }
+.videos__filters[hidden], .videos__grid > [hidden] { display: none; }
+.videos__grid > li { min-width: 0; }
+.video-card { height: 100%; }
+.video-card__media { overflow: hidden; height: 220px; background: #ececec; }
+.video-card__poster { position: absolute; inset: 0; }
+.video-card__image--first { top: 21.04%; left: 0.13%; width: 99.95%; height: 95.4%; object-fit: fill; }
+.videos__status { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.videos__filter:focus-visible { outline: 3px solid #41465b; outline-offset: 5px; border-radius: 32px; }
+@media (hover: hover) {
+  .videos__filter:not([aria-pressed="true"]):hover { background: #d7dfe9; }
+}
+@media (width < 800px) {
+  .videos { padding-top: 80px; padding-bottom: 30px; }
+}
+@media (width < 768px) {
+  .videos { padding-inline: 16px; }
+  .videos__header { flex-wrap: wrap; gap: 28px; margin-bottom: 36px; }
+  .videos__title { font-size: clamp(44px, 10vw, 72px); letter-spacing: 1px; }
+  .videos__filters { gap: 12px; margin-bottom: 36px; }
+  .videos__filter { padding: 14px 18px; font-size: 16px; line-height: 1.3; }
+  .video-card__media { height: auto; aspect-ratio: 380 / 220; }
+  .video-card__poster { height: 100%; aspect-ratio: auto; }
+  .video-card__image--first { height: 95.4%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .videos__filter { transition: none; }
+}
