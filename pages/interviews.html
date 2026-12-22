@@ -11,6 +11,7 @@
   <link rel="stylesheet" href="../css/round-link.css">
   <link rel="stylesheet" href="../css/responsive.css">
   <link rel="stylesheet" href="../css/interviews.css">
+  <script src="../js/interviews.js" defer></script>
 </head>
 <body>
   <main class="interviews" aria-labelledby="interviews-title">
@@ -23,7 +24,7 @@
         <span class="round-link__label">Пресс-служба</span>
       </a>
     </header>
-    <ul class="interviews__grid" aria-label="Интервью Владимира Потанина">
+    <ul class="interviews__grid" id="interviews-list" tabindex="-1" aria-label="Интервью Владимира Потанина">
       <li class="interviews__item">
         <article>
           <a class="interview-card" href="interview.html" aria-labelledby="interview-title-1">
@@ -102,12 +103,325 @@
           </a>
         </article>
       </li>
+      <li class="interviews__item">
+        <article>
+          <a class="interview-card" href="interview.html" aria-labelledby="interview-title-7">
+            <div class="interview-card__media">
+              <img class="interview-card__image" src="../assets/images/interviews/interview-1.png" width="380" height="220" alt="" loading="lazy" decoding="async">
+              <time class="interview-card__date" datetime="2025-04-07">07.04.2025</time>
+            </div>
+            <div class="interview-card__body">
+              <h2 class="interview-card__title" id="interview-title-7">Потанин: «Овечкин пишет историю, как Гагарин» — интервью «Матч ТВ»</h2>
+            </div>
+          </a>
+        </article>
+      </li>
+      <li class="interviews__item">
+        <article>
+          <a class="interview-card" href="interview-2.html" aria-labelledby="interview-title-8">
+            <div class="interview-card__media">
+              <img class="interview-card__image" src="../assets/images/interviews/interview-2.png" width="380" height="220" alt="" loading="lazy" decoding="async">
+              <time class="interview-card__date" datetime="2025-01-20">20.01.2025</time>
+            </div>
+            <div class="interview-card__body">
+              <h2 class="interview-card__title" id="interview-title-8">Владимир Потанин — «Комсомольской правде»: «Рад, что кинематограф избавляется от стереотипов в отношении предпринимателей»</h2>
+            </div>
+          </a>
+        </article>
+      </li>
+      <li class="interviews__item">
+        <article>
+          <a class="interview-card" href="interview-3.html" aria-labelledby="interview-title-9">
+            <div class="interview-card__media">
+              <img class="interview-card__image" src="../assets/images/interviews/interview-3.png" width="380" height="220" alt="" loading="lazy" decoding="async">
+              <time class="interview-card__date" datetime="2023-01-23">23.01.2023</time>
+            </div>
+            <div class="interview-card__body">
+              <h2 class="interview-card__title" id="interview-title-9">Владимир Потанин — РБК: «Не надо конфискаций, не надо национализации»</h2>
+            </div>
+          </a>
+        </article>
+      </li>
+      <li class="interviews__item">
+        <article>
+          <a class="interview-card" href="interview-4.html" aria-labelledby="interview-title-10">
+            <div class="interview-card__media">
+              <img class="interview-card__image" src="../assets/images/interviews/interview-4.png" width="380" height="220" alt="" loading="lazy" decoding="async">
+              <time class="interview-card__date" datetime="2022-12-16">16.12.2022</time>
+            </div>
+            <div class="interview-card__body">
+              <h2 class="interview-card__title" id="interview-title-10">Владимир Потанин — МАТЧ-ТВ: «Роналду хорош, но Месси делает всю команду хорошей. В этом их разница»</h2>
+            </div>
+          </a>
+        </article>
+      </li>
+      <li class="interviews__item">
+        <article>
+          <a class="interview-card" href="interview-5.html" aria-labelledby="interview-title-11">
+            <div class="interview-card__media">
+              <img class="interview-card__image" src="../assets/images/interviews/interview-5.png" width="380" height="220" alt="" loading="lazy" decoding="async">
+              <time class="interview-card__date" datetime="2022-09-17">17.09.2022</time>
+            </div>
+            <div class="interview-card__body">
+              <h2 class="interview-card__title" id="interview-title-11">Владимир Потанин — РБК: «Хотелось бы, чтобы 25% «Норникеля» вернулись людям»</h2>
+            </div>
+          </a>
+        </article>
+      </li>
+      <li class="interviews__item">
+        <article>
+          <a class="interview-card" href="interview-6.html" aria-labelledby="interview-title-12">
+            <div class="interview-card__media">
+              <img class="interview-card__image" src="../assets/images/interviews/interview-6.png" width="380" height="220" alt="" loading="lazy" decoding="async">
+              <time class="interview-card__date" datetime="2022-07-05">05.07.2022</time>
+            </div>
+            <div class="interview-card__body">
+              <h2 class="interview-card__title" id="interview-title-12">В. Потанин — РБК: «Я готов разговаривать о слиянии UC Rusal и «Норникеля»</h2>
+            </div>
+          </a>
+        </article>
+      </li>
+      <li class="interviews__item">
+        <article>
+          <a class="interview-card" href="interview.html" aria-labelledby="interview-title-13">
+            <div class="interview-card__media">
+              <img class="interview-card__image" src="../assets/images/interviews/interview-1.png" width="380" height="220" alt="" loading="lazy" decoding="async">
+              <time class="interview-card__date" datetime="2025-04-07">07.04.2025</time>
+            </div>
+            <div class="interview-card__body">
+              <h2 class="interview-card__title" id="interview-title-13">Потанин: «Овечкин пишет историю, как Гагарин» — интервью «Матч ТВ»</h2>
+            </div>
+          </a>
+        </article>
+      </li>
+      <li class="interviews__item">
+        <article>
+          <a class="interview-card" href="interview-2.html" aria-labelledby="interview-title-14">
+            <div class="interview-card__media">
+              <img class="interview-card__image" src="../assets/images/interviews/interview-2.png" width="380" height="220" alt="" loading="lazy" decoding="async">
+              <time class="interview-card__date" datetime="2025-01-20">20.01.2025</time>
+            </div>
+            <div class="interview-card__body">
+              <h2 class="interview-card__title" id="interview-title-14">Владимир Потанин — «Комсомольской правде»: «Рад, что кинематограф избавляется от стереотипов в отношении предпринимателей»</h2>
+            </div>
+          </a>
+        </article>
+      </li>
+      <li class="interviews__item">
+        <article>
+          <a class="interview-card" href="interview-3.html" aria-labelledby="interview-title-15">
+            <div class="interview-card__media">
+              <img class="interview-card__image" src="../assets/images/interviews/interview-3.png" width="380" height="220" alt="" loading="lazy" decoding="async">
+              <time class="interview-card__date" datetime="2023-01-23">23.01.2023</time>
+            </div>
+            <div class="interview-card__body">
+              <h2 class="interview-card__title" id="interview-title-15">Владимир Потанин — РБК: «Не надо конфискаций, не надо национализации»</h2>
+            </div>
+          </a>
+        </article>
+      </li>
+      <li class="interviews__item">
+        <article>
+          <a class="interview-card" href="interview-4.html" aria-labelledby="interview-title-16">
+            <div class="interview-card__media">
+              <img class="interview-card__image" src="../assets/images/interviews/interview-4.png" width="380" height="220" alt="" loading="lazy" decoding="async">
+              <time class="interview-card__date" datetime="2022-12-16">16.12.2022</time>
+            </div>
+            <div class="interview-card__body">
+              <h2 class="interview-card__title" id="interview-title-16">Владимир Потанин — МАТЧ-ТВ: «Роналду хорош, но Месси делает всю команду хорошей. В этом их разница»</h2>
+            </div>
+          </a>
+        </article>
+      </li>
+      <li class="interviews__item">
+        <article>
+          <a class="interview-card" href="interview-5.html" aria-labelledby="interview-title-17">
+            <div class="interview-card__media">
+              <img class="interview-card__image" src="../assets/images/interviews/interview-5.png" width="380" height="220" alt="" loading="lazy" decoding="async">
+              <time class="interview-card__date" datetime="2022-09-17">17.09.2022</time>
+            </div>
+            <div class="interview-card__body">
+              <h2 class="interview-card__title" id="interview-title-17">Владимир Потанин — РБК: «Хотелось бы, чтобы 25% «Норникеля» вернулись людям»</h2>
+            </div>
+          </a>
+        </article>
+      </li>
+      <li class="interviews__item">
+        <article>
+          <a class="interview-card" href="interview-6.html" aria-labelledby="interview-title-18">
+            <div class="interview-card__media">
+              <img class="interview-card__image" src="../assets/images/interviews/interview-6.png" width="380" height="220" alt="" loading="lazy" decoding="async">
+              <time class="interview-card__date" datetime="2022-07-05">05.07.2022</time>
+            </div>
+            <div class="interview-card__body">
+              <h2 class="interview-card__title" id="interview-title-18">В. Потанин — РБК: «Я готов разговаривать о слиянии UC Rusal и «Норникеля»</h2>
+            </div>
+          </a>
+        </article>
+      </li>
+      <li class="interviews__item">
+        <article>
+          <a class="interview-card" href="interview.html" aria-labelledby="interview-title-19">
+            <div class="interview-card__media">
+              <img class="interview-card__image" src="../assets/images/interviews/interview-1.png" width="380" height="220" alt="" loading="lazy" decoding="async">
+              <time class="interview-card__date" datetime="2025-04-07">07.04.2025</time>
+            </div>
+            <div class="interview-card__body">
+              <h2 class="interview-card__title" id="interview-title-19">Потанин: «Овечкин пишет историю, как Гагарин» — интервью «Матч ТВ»</h2>
+            </div>
+          </a>
+        </article>
+      </li>
+      <li class="interviews__item">
+        <article>
+          <a class="interview-card" href="interview-2.html" aria-labelledby="interview-title-20">
+            <div class="interview-card__media">
+              <img class="interview-card__image" src="../assets/images/interviews/interview-2.png" width="380" height="220" alt="" loading="lazy" decoding="async">
+              <time class="interview-card__date" datetime="2025-01-20">20.01.2025</time>
+            </div>
+            <div class="interview-card__body">
+              <h2 class="interview-card__title" id="interview-title-20">Владимир Потанин — «Комсомольской правде»: «Рад, что кинематограф избавляется от стереотипов в отношении предпринимателей»</h2>
+            </div>
+          </a>
+        </article>
+      </li>
+      <li class="interviews__item">
+        <article>
+          <a class="interview-card" href="interview-3.html" aria-labelledby="interview-title-21">
+            <div class="interview-card__media">
+              <img class="interview-card__image" src="../assets/images/interviews/interview-3.png" width="380" height="220" alt="" loading="lazy" decoding="async">
+              <time class="interview-card__date" datetime="2023-01-23">23.01.2023</time>
+            </div>
+            <div class="interview-card__body">
+              <h2 class="interview-card__title" id="interview-title-21">Владимир Потанин — РБК: «Не надо конфискаций, не надо национализации»</h2>
+            </div>
+          </a>
+        </article>
+      </li>
+      <li class="interviews__item">
+        <article>
+          <a class="interview-card" href="interview-4.html" aria-labelledby="interview-title-22">
+            <div class="interview-card__media">
+              <img class="interview-card__image" src="../assets/images/interviews/interview-4.png" width="380" height="220" alt="" loading="lazy" decoding="async">
+              <time class="interview-card__date" datetime="2022-12-16">16.12.2022</time>
+            </div>
+            <div class="interview-card__body">
+              <h2 class="interview-card__title" id="interview-title-22">Владимир Потанин — МАТЧ-ТВ: «Роналду хорош, но Месси делает всю команду хорошей. В этом их разница»</h2>
+            </div>
+          </a>
+        </article>
+      </li>
+      <li class="interviews__item">
+        <article>
+          <a class="interview-card" href="interview-5.html" aria-labelledby="interview-title-23">
+            <div class="interview-card__media">
+              <img class="interview-card__image" src="../assets/images/interviews/interview-5.png" width="380" height="220" alt="" loading="lazy" decoding="async">
+              <time class="interview-card__date" datetime="2022-09-17">17.09.2022</time>
+            </div>
+            <div class="interview-card__body">
+              <h2 class="interview-card__title" id="interview-title-23">Владимир Потанин — РБК: «Хотелось бы, чтобы 25% «Норникеля» вернулись людям»</h2>
+            </div>
+          </a>
+        </article>
+      </li>
+      <li class="interviews__item">
+        <article>
+          <a class="interview-card" href="interview-6.html" aria-labelledby="interview-title-24">
+            <div class="interview-card__media">
+              <img class="interview-card__image" src="../assets/images/interviews/interview-6.png" width="380" height="220" alt="" loading="lazy" decoding="async">
+              <time class="interview-card__date" datetime="2022-07-05">05.07.2022</time>
+            </div>
+            <div class="interview-card__body">
+              <h2 class="interview-card__title" id="interview-title-24">В. Потанин — РБК: «Я готов разговаривать о слиянии UC Rusal и «Норникеля»</h2>
+            </div>
+          </a>
+        </article>
+      </li>
+      <li class="interviews__item">
+        <article>
+          <a class="interview-card" href="interview.html" aria-labelledby="interview-title-25">
+            <div class="interview-card__media">
+              <img class="interview-card__image" src="../assets/images/interviews/interview-1.png" width="380" height="220" alt="" loading="lazy" decoding="async">
+              <time class="interview-card__date" datetime="2025-04-07">07.04.2025</time>
+            </div>
+            <div class="interview-card__body">
+              <h2 class="interview-card__title" id="interview-title-25">Потанин: «Овечкин пишет историю, как Гагарин» — интервью «Матч ТВ»</h2>
+            </div>
+          </a>
+        </article>
+      </li>
+      <li class="interviews__item">
+        <article>
+          <a class="interview-card" href="interview-2.html" aria-labelledby="interview-title-26">
+            <div class="interview-card__media">
+              <img class="interview-card__image" src="../assets/images/interviews/interview-2.png" width="380" height="220" alt="" loading="lazy" decoding="async">
+              <time class="interview-card__date" datetime="2025-01-20">20.01.2025</time>
+            </div>
+            <div class="interview-card__body">
+              <h2 class="interview-card__title" id="interview-title-26">Владимир Потанин — «Комсомольской правде»: «Рад, что кинематограф избавляется от стереотипов в отношении предпринимателей»</h2>
+            </div>
+          </a>
+        </article>
+      </li>
+      <li class="interviews__item">
+        <article>
+          <a class="interview-card" href="interview-3.html" aria-labelledby="interview-title-27">
+            <div class="interview-card__media">
+              <img class="interview-card__image" src="../assets/images/interviews/interview-3.png" width="380" height="220" alt="" loading="lazy" decoding="async">
+              <time class="interview-card__date" datetime="2023-01-23">23.01.2023</time>
+            </div>
+            <div class="interview-card__body">
+              <h2 class="interview-card__title" id="interview-title-27">Владимир Потанин — РБК: «Не надо конфискаций, не надо национализации»</h2>
+            </div>
+          </a>
+        </article>
+      </li>
+      <li class="interviews__item">
+        <article>
+          <a class="interview-card" href="interview-4.html" aria-labelledby="interview-title-28">
+            <div class="interview-card__media">
+              <img class="interview-card__image" src="../assets/images/interviews/interview-4.png" width="380" height="220" alt="" loading="lazy" decoding="async">
+              <time class="interview-card__date" datetime="2022-12-16">16.12.2022</time>
+            </div>
+            <div class="interview-card__body">
+              <h2 class="interview-card__title" id="interview-title-28">Владимир Потанин — МАТЧ-ТВ: «Роналду хорош, но Месси делает всю команду хорошей. В этом их разница»</h2>
+            </div>
+          </a>
+        </article>
+      </li>
+      <li class="interviews__item">
+        <article>
+          <a class="interview-card" href="interview-5.html" aria-labelledby="interview-title-29">
+            <div class="interview-card__media">
+              <img class="interview-card__image" src="../assets/images/interviews/interview-5.png" width="380" height="220" alt="" loading="lazy" decoding="async">
+              <time class="interview-card__date" datetime="2022-09-17">17.09.2022</time>
+            </div>
+            <div class="interview-card__body">
+              <h2 class="interview-card__title" id="interview-title-29">Владимир Потанин — РБК: «Хотелось бы, чтобы 25% «Норникеля» вернулись людям»</h2>
+            </div>
+          </a>
+        </article>
+      </li>
+      <li class="interviews__item">
+        <article>
+          <a class="interview-card" href="interview-6.html" aria-labelledby="interview-title-30">
+            <div class="interview-card__media">
+              <img class="interview-card__image" src="../assets/images/interviews/interview-6.png" width="380" height="220" alt="" loading="lazy" decoding="async">
+              <time class="interview-card__date" datetime="2022-07-05">05.07.2022</time>
+            </div>
+            <div class="interview-card__body">
+              <h2 class="interview-card__title" id="interview-title-30">В. Потанин — РБК: «Я готов разговаривать о слиянии UC Rusal и «Норникеля»</h2>
+            </div>
+          </a>
+        </article>
+      </li>
     </ul>
-    <nav class="interviews-pagination" aria-label="Страницы интервью">
-      <button class="interviews-pagination__button" type="button" disabled>Назад</button>
-      <span class="interviews-pagination__current" aria-current="page" aria-label="Страница 1 из 1">1</span>
-      <button class="interviews-pagination__button" type="button" disabled>Вперед</button>
+    <nav class="interviews-pagination" aria-label="Страницы интервью" hidden>
+      <button class="interviews-pagination__button" type="button" data-page-step="-1" aria-controls="interviews-list" disabled>Назад</button>
+      <div class="interviews-pagination__pages"></div>
+      <button class="interviews-pagination__button" type="button" data-page-step="1" aria-controls="interviews-list" disabled>Вперёд</button>
     </nav>
+    <p class="interviews__status" role="status" aria-live="polite"></p>
 
   </main>
 </body>

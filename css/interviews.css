@@ -78,10 +78,34 @@
 
 .interviews-pagination {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: center;
   gap: 10px;
   margin-top: 64px;
+}
+
+.interviews-pagination[hidden],
+.interviews-pagination__button[hidden],
+.interviews__item[hidden] {
+  display: none;
+}
+
+.interviews-pagination__pages {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  max-width: 100%;
+}
+
+.interviews__status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
 }
 
 .interviews-pagination__button {
@@ -97,6 +121,25 @@
 
 .interviews-pagination__button:disabled {
   opacity: 0.6;
+}
+
+.interviews-pagination__button:not(:disabled) {
+  cursor: pointer;
+}
+
+.interviews-pagination__button:focus-visible {
+  outline: 3px solid #41465b;
+  outline-offset: 3px;
+}
+
+.interviews-pagination__button[data-page] {
+  padding: 6px;
+}
+
+.interviews-pagination__button[aria-current="page"] {
+  border-color: #0dbfd7;
+  background: #0dbfd7;
+  color: #fff;
 }
 
 .interviews-pagination__current {
